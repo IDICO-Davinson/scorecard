@@ -1,0 +1,54 @@
+# Manifest de inyeccion de parametros y secretos.
+# Ruta relativa a workflow/. Columnas separadas por 2+ espacios o tabs.
+
+DB Connector (#1678)/settings.xml	replace
+Events OUTSI (#309)/DB Connector (#6)/settings.xml	replace
+Events OUTSI (#309)/Excel Writer (#1287)/settings.xml	replace
+Events OUTSI (#309)/Salesforce Connector (#305)/settings.xml	replace
+Events OUTSI (#309)/Send to Tableau Server (#1302)/settings.xml	replace
+Events OUTSI (#309)/Send to Tableau Server (#308)/settings.xml	replace
+Events OUTSI (#309)/Variable to Credentials (#3)/settings.xml	replace
+Events OUTSI (#309)/calcular eve (#397)/DB Connector (#57)/settings.xml	replace
+Events OUTSI (#309)/calcular eve (#397)/DB Connector (#66)/settings.xml	replace
+Excel Reader (#110)/settings.xml	replace
+Excel Reader (#1679)/settings.xml	replace
+Excel Reader (#438)/settings.xml	replace
+INVOICE (#466)/DB Connector (#463)/settings.xml	replace
+INVOICE (#466)/Send to Tableau Server (#464)/settings.xml	replace
+PostgreSQL Connector (#483)/settings.xml	replace
+Send to Tableau Server (#1658)/settings.xml	replace
+Send to Tableau Server (#8)/settings.xml	replace
+Table Writer (#90)/settings.xml	replace
+ajuste statu (#454)/DB Connector (#1678)/settings.xml	replace
+dias OP_Q_SO (#663)/DB Connector (#57)/settings.xml	replace
+dias OP_Q_SO (#663)/DB Connector (#66)/settings.xml	replace
+dias OP_Q_SO (#663)/DB Connector (#663)/settings.xml	replace
+dias OP_Q_SO (#663)/DB Connector (#664)/settings.xml	replace
+dias OP_Q_SO (#663)/Send to Tableau Server (#644)/settings.xml	replace
+
+ARREGLAR HOR (#141)/Python Source _legacy_ (#148)/settings.xml	python	python/python_source_141_148.py
+dias OP_Q_SO (#663)/Component (#1317)/cc (#688)/Control (#5)/da (#8)/Python View _legacy_ (#3)/settings.xml	python	python/python_view_663_1317_688_5_8_3.py
+dias OP_Q_SO (#663)/Component (#1317)/cc (#688)/Control (#5)/da (#8)/Python View _legacy_ (#5)/settings.xml	python	python/python_view_663_1317_688_5_8_5.py
+dias OP_Q_SO (#663)/Component (#1317)/cc (#688)/Control (#5)/da (#8)/Python View _legacy_ (#6)/settings.xml	python	python/python_view_663_1317_688_5_8_6.py
+dias OP_Q_SO (#663)/Component (#1317)/cc (#688)/Control (#5)/da (#8)/Python View _legacy_ (#7)/settings.xml	python	python/python_view_663_1317_688_5_8_7.py
+dias OP_Q_SO (#663)/Component (#1317)/cc (#688)/Control (#5)/da (#8)/Python View _legacy_ (#8)/settings.xml	python	python/python_view_663_1317_688_5_8_8.py
+dias OP_Q_SO (#663)/Component (#1317)/cc (#688)/Control (#5)/da (#8)/Python View _legacy_ (#9)/settings.xml	python	python/python_view_663_1317_688_5_8_9.py
+dias OP_Q_SO (#663)/Component (#1317)/cc (#688)/Control (#5)/ee (#9)/Python View _legacy_ (#3)/settings.xml	python	python/python_view_663_1317_688_5_9_3.py
+dias OP_Q_SO (#663)/Component (#1317)/cc (#688)/Control (#5)/ee (#9)/Python View _legacy_ (#5)/settings.xml	python	python/python_view_663_1317_688_5_9_5.py
+dias OP_Q_SO (#663)/Component (#1317)/cc (#688)/Control (#5)/ee (#9)/Python View _legacy_ (#6)/settings.xml	python	python/python_view_663_1317_688_5_9_6.py
+dias OP_Q_SO (#663)/Component (#1317)/cc (#688)/Control (#5)/ee (#9)/Python View _legacy_ (#7)/settings.xml	python	python/python_view_663_1317_688_5_9_7.py
+dias OP_Q_SO (#663)/Component (#1317)/cc (#688)/Control (#5)/ee (#9)/Python View _legacy_ (#8)/settings.xml	python	python/python_view_663_1317_688_5_9_8.py
+dias OP_Q_SO (#663)/Component (#1317)/cc (#688)/Control (#5)/ee (#9)/Python View _legacy_ (#9)/settings.xml	python	python/python_view_663_1317_688_5_9_9.py
+Events OUTSI (#309)/ARREGLAR ORG (#101)/Python Script _legacy_ (#333)/settings.xml	python	python/python_script_309_101_333.py
+Events OUTSI (#309)/ARREGLAR ORG (#101)/Python Script _legacy_ (#336)/settings.xml	python	python/python_script_309_101_336.py
+Events OUTSI (#309)/calcular eve (#397)/Python Script _legacy_ (#380)/settings.xml	python	python/python_script_309_397_380.py
+Events OUTSI (#309)/calcular eve (#397)/Python Script _legacy_ (#393)/settings.xml	python	python/python_script_309_397_393.py
+Events OUTSI (#309)/calcular eve (#397)/Python Script _legacy_ (#421)/settings.xml	python	python/python_script_309_397_421.py
+Events OUTSI (#309)/calcular eve (#397)/Python Script _legacy_ (#438)/settings.xml	python	python/python_script_309_397_438.py
+Events OUTSI (#309)/Python Script _legacy_ (#1296)/settings.xml	python	python/python_script_309_1296.py
+Events OUTSI (#309)/Python Source _legacy_ (#1)/settings.xml	python	python/python_source_309_1.py
+outside (#303)/Python Script _legacy_ (#144)/settings.xml	python	python/python_script_303_144.py
+outside (#303)/Python Script _legacy_ (#161)/settings.xml	python	python/python_script_303_161.py
+Python Script _legacy_ (#121)/settings.xml	python	python/python_script_121.py
+Python Script _legacy_ (#421)/settings.xml	python	python/python_script_421.py
+SO inside by (#1663)/Python Source _legacy_ (#1635)/settings.xml	python	python/python_source_1663_1635.py

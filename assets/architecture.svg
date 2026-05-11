@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="220" viewBox="0 0 980 220">
+  <rect width="980" height="220" fill="#f5f2ea"/>
+  <rect x="30" y="55" width="180" height="90" rx="18" fill="#213547"/>
+  <text x="120" y="95" font-family="Segoe UI, Arial, sans-serif" font-size="24" text-anchor="middle" fill="#ffffff">Source</text>
+  <text x="120" y="125" font-family="Segoe UI, Arial, sans-serif" font-size="14" text-anchor="middle" fill="#d8e2ea">DB / API / file</text>
+  <rect x="290" y="35" width="220" height="130" rx="22" fill="#c86b3c"/>
+  <text x="400" y="88" font-family="Segoe UI, Arial, sans-serif" font-size="26" text-anchor="middle" fill="#ffffff">KNIME Workflow</text>
+  <text x="400" y="118" font-family="Segoe UI, Arial, sans-serif" font-size="14" text-anchor="middle" fill="#fff0e8">Business logic</text>
+  <rect x="590" y="55" width="150" height="90" rx="18" fill="#49796b"/>
+  <text x="665" y="95" font-family="Segoe UI, Arial, sans-serif" font-size="24" text-anchor="middle" fill="#ffffff">Python/R</text>
+  <text x="665" y="125" font-family="Segoe UI, Arial, sans-serif" font-size="14" text-anchor="middle" fill="#e2f3ee">Helpers</text>
+  <rect x="800" y="55" width="150" height="90" rx="18" fill="#7d2e2f"/>
+  <text x="875" y="95" font-family="Segoe UI, Arial, sans-serif" font-size="22" text-anchor="middle" fill="#ffffff">Output</text>
+  <text x="875" y="125" font-family="Segoe UI, Arial, sans-serif" font-size="14" text-anchor="middle" fill="#f7d8d8">Tableau / email / DB</text>
+</svg>

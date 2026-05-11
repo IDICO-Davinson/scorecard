@@ -1,0 +1,54 @@
+# KNIME
+.metadata/
+.artifacts/
+.knimeLock
+.savedWithData
+**/internal/
+**/port_*/
+tmp/
+*.tmp
+workflow/.metadata/
+workflow/Example Workflows/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# R
+.Rhistory
+.RData
+.Ruserdata
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+logs/*.log
+
+# Output
+output/*
+!output/.gitkeep
+
+# Secrets
+.env
+*.pem
+*.key
+secrets/
+config/env.local.txt
+config/env.local.ps1
+config/env.local.example.txt.bak
+config/*/env.local
+config/*/env.local.ps1
+config/*/credentials*
+
+# OS
+.DS_Store
+Thumbs.db
+
+**/internalTables/
+*.knwf
+*.table

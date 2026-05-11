@@ -1,0 +1,390 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns="http://www.knime.org/2008/09/XMLConfig" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.knime.org/2008/09/XMLConfig http://www.knime.org/XMLConfig_2008_09.xsd" key="settings.xml">
+    <entry key="node_file" type="xstring" value="settings.xml"/>
+    <config key="flow_stack"/>
+    <config key="internal_node_subsettings">
+        <entry key="memory_policy" type="xstring" value="CacheSmallInMemory"/>
+    </config>
+    <config key="model">
+        <entry key="objectName" type="xstring" value="Account"/>
+        <config key="fields">
+            <config key="field-0">
+                <entry key="fieldName" type="xstring" value="ABX__c"/>
+                <entry key="fieldLabel" type="xstring" value="ABX"/>
+                <entry key="fieldType" type="xstring" value="BOOLEAN"/>
+            </config>
+            <config key="field-1">
+                <entry key="fieldName" type="xstring" value="Id"/>
+                <entry key="fieldLabel" type="xstring" value="Account ID"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-2">
+                <entry key="fieldName" type="xstring" value="Name"/>
+                <entry key="fieldLabel" type="xstring" value="Account Name"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-3">
+                <entry key="fieldName" type="xstring" value="Phone"/>
+                <entry key="fieldLabel" type="xstring" value="Account Phone"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-4">
+                <entry key="fieldName" type="xstring" value="AccountSource"/>
+                <entry key="fieldLabel" type="xstring" value="Account Source"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-5">
+                <entry key="fieldName" type="xstring" value="Type"/>
+                <entry key="fieldLabel" type="xstring" value="Account Type"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-6">
+                <entry key="fieldName" type="xstring" value="ActivityMetricId"/>
+                <entry key="fieldLabel" type="xstring" value="Activity Metric ID"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-7">
+                <entry key="fieldName" type="xstring" value="BillingAddress"/>
+                <entry key="fieldLabel" type="xstring" value="Address"/>
+                <entry key="fieldType" type="xstring" value="ADDRESS"/>
+            </config>
+            <config key="field-8">
+                <entry key="fieldName" type="xstring" value="BillingGeocodeAccuracy"/>
+                <entry key="fieldLabel" type="xstring" value="Billing Geocode Accuracy"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-9">
+                <entry key="fieldName" type="xstring" value="Brand__c"/>
+                <entry key="fieldLabel" type="xstring" value="Brand"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-10">
+                <entry key="fieldName" type="xstring" value="Category__c"/>
+                <entry key="fieldLabel" type="xstring" value="Category"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-11">
+                <entry key="fieldName" type="xstring" value="BillingCity"/>
+                <entry key="fieldLabel" type="xstring" value="City"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-12">
+                <entry key="fieldName" type="xstring" value="Description"/>
+                <entry key="fieldLabel" type="xstring" value="Comments"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-13">
+                <entry key="fieldName" type="xstring" value="BillingCountry"/>
+                <entry key="fieldLabel" type="xstring" value="Country"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-14">
+                <entry key="fieldName" type="xstring" value="CreatedById"/>
+                <entry key="fieldLabel" type="xstring" value="Created By ID"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-15">
+                <entry key="fieldName" type="xstring" value="CreatedDate"/>
+                <entry key="fieldLabel" type="xstring" value="Created Date"/>
+                <entry key="fieldType" type="xstring" value="DATETIME"/>
+            </config>
+            <config key="field-16">
+                <entry key="fieldName" type="xstring" value="whatslly__Created_by_Whatslly__c"/>
+                <entry key="fieldLabel" type="xstring" value="Created by Tuvis"/>
+                <entry key="fieldType" type="xstring" value="BOOLEAN"/>
+            </config>
+            <config key="field-17">
+                <entry key="fieldName" type="xstring" value="Currency__c"/>
+                <entry key="fieldLabel" type="xstring" value="Currency"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-18">
+                <entry key="fieldName" type="xstring" value="Custom_Form__c"/>
+                <entry key="fieldLabel" type="xstring" value="Custom Form"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-19">
+                <entry key="fieldName" type="xstring" value="Jigsaw"/>
+                <entry key="fieldLabel" type="xstring" value="Data.com Key"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-20">
+                <entry key="fieldName" type="xstring" value="IsDeleted"/>
+                <entry key="fieldLabel" type="xstring" value="Deleted"/>
+                <entry key="fieldType" type="xstring" value="BOOLEAN"/>
+            </config>
+            <config key="field-21">
+                <entry key="fieldName" type="xstring" value="Email__c"/>
+                <entry key="fieldLabel" type="xstring" value="Email"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-22">
+                <entry key="fieldName" type="xstring" value="NumberOfEmployees"/>
+                <entry key="fieldLabel" type="xstring" value="Employees"/>
+                <entry key="fieldType" type="xstring" value="INTEGER"/>
+            </config>
+            <config key="field-23">
+                <entry key="fieldName" type="xstring" value="IDICO_Services__c"/>
+                <entry key="fieldLabel" type="xstring" value="IDICO Services"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-24">
+                <entry key="fieldName" type="xstring" value="IDICO_Sievo_Stage__c"/>
+                <entry key="fieldLabel" type="xstring" value="IDICO Sievo Stage"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-25">
+                <entry key="fieldName" type="xstring" value="Industry"/>
+                <entry key="fieldLabel" type="xstring" value="Industry"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-26">
+                <entry key="fieldName" type="xstring" value="JigsawCompanyId"/>
+                <entry key="fieldLabel" type="xstring" value="Jigsaw Company ID"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-27">
+                <entry key="fieldName" type="xstring" value="LastActivityDate"/>
+                <entry key="fieldLabel" type="xstring" value="Last Activity"/>
+                <entry key="fieldType" type="xstring" value="DATE"/>
+            </config>
+            <config key="field-28">
+                <entry key="fieldName" type="xstring" value="LastModifiedById"/>
+                <entry key="fieldLabel" type="xstring" value="Last Modified By ID"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-29">
+                <entry key="fieldName" type="xstring" value="LastModifiedDate"/>
+                <entry key="fieldLabel" type="xstring" value="Last Modified Date"/>
+                <entry key="fieldType" type="xstring" value="DATETIME"/>
+            </config>
+            <config key="field-30">
+                <entry key="fieldName" type="xstring" value="LastReferencedDate"/>
+                <entry key="fieldLabel" type="xstring" value="Last Referenced Date"/>
+                <entry key="fieldType" type="xstring" value="DATETIME"/>
+            </config>
+            <config key="field-31">
+                <entry key="fieldName" type="xstring" value="LastViewedDate"/>
+                <entry key="fieldLabel" type="xstring" value="Last Viewed Date"/>
+                <entry key="fieldType" type="xstring" value="DATETIME"/>
+            </config>
+            <config key="field-32">
+                <entry key="fieldName" type="xstring" value="whatslly__Last_WhatsApp_Message_Time__c"/>
+                <entry key="fieldLabel" type="xstring" value="Last WhatsApp Message Time"/>
+                <entry key="fieldType" type="xstring" value="DATETIME"/>
+            </config>
+            <config key="field-33">
+                <entry key="fieldName" type="xstring" value="BillingLatitude"/>
+                <entry key="fieldLabel" type="xstring" value="Latitude"/>
+                <entry key="fieldType" type="xstring" value="DOUBLE"/>
+            </config>
+            <config key="field-34">
+                <entry key="fieldName" type="xstring" value="BillingLongitude"/>
+                <entry key="fieldLabel" type="xstring" value="Longitude"/>
+                <entry key="fieldType" type="xstring" value="DOUBLE"/>
+            </config>
+            <config key="field-35">
+                <entry key="fieldName" type="xstring" value="MasterRecordId"/>
+                <entry key="fieldLabel" type="xstring" value="Master Record ID"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-36">
+                <entry key="fieldName" type="xstring" value="NIT__c"/>
+                <entry key="fieldLabel" type="xstring" value="NIT"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-37">
+                <entry key="fieldName" type="xstring" value="Netsuite_ID__c"/>
+                <entry key="fieldLabel" type="xstring" value="Netsuite ID"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-38">
+                <entry key="fieldName" type="xstring" value="Netsuite_Name__c"/>
+                <entry key="fieldLabel" type="xstring" value="Netsuite Name"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-39">
+                <entry key="fieldName" type="xstring" value="OwnerId"/>
+                <entry key="fieldLabel" type="xstring" value="Owner ID"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-40">
+                <entry key="fieldName" type="xstring" value="ParentId"/>
+                <entry key="fieldLabel" type="xstring" value="Parent Account ID"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-41">
+                <entry key="fieldName" type="xstring" value="PhotoUrl"/>
+                <entry key="fieldLabel" type="xstring" value="Photo URL"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-42">
+                <entry key="fieldName" type="xstring" value="Primary_Currency__c"/>
+                <entry key="fieldLabel" type="xstring" value="Primary Currency"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-43">
+                <entry key="fieldName" type="xstring" value="RecordTypeId"/>
+                <entry key="fieldLabel" type="xstring" value="Record Type ID"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-44">
+                <entry key="fieldName" type="xstring" value="SicDesc"/>
+                <entry key="fieldLabel" type="xstring" value="SIC Description"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-45">
+                <entry key="fieldName" type="xstring" value="SIEVO_Status__c"/>
+                <entry key="fieldLabel" type="xstring" value="SIEVO Status"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-46">
+                <entry key="fieldName" type="xstring" value="ShippingAddress"/>
+                <entry key="fieldLabel" type="xstring" value="Shipping Address"/>
+                <entry key="fieldType" type="xstring" value="ADDRESS"/>
+            </config>
+            <config key="field-47">
+                <entry key="fieldName" type="xstring" value="ShippingCity"/>
+                <entry key="fieldLabel" type="xstring" value="Shipping City"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-48">
+                <entry key="fieldName" type="xstring" value="ShippingCountry"/>
+                <entry key="fieldLabel" type="xstring" value="Shipping Country"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-49">
+                <entry key="fieldName" type="xstring" value="ShippingGeocodeAccuracy"/>
+                <entry key="fieldLabel" type="xstring" value="Shipping Geocode Accuracy"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-50">
+                <entry key="fieldName" type="xstring" value="ShippingLatitude"/>
+                <entry key="fieldLabel" type="xstring" value="Shipping Latitude"/>
+                <entry key="fieldType" type="xstring" value="DOUBLE"/>
+            </config>
+            <config key="field-51">
+                <entry key="fieldName" type="xstring" value="ShippingLongitude"/>
+                <entry key="fieldLabel" type="xstring" value="Shipping Longitude"/>
+                <entry key="fieldType" type="xstring" value="DOUBLE"/>
+            </config>
+            <config key="field-52">
+                <entry key="fieldName" type="xstring" value="ShippingState"/>
+                <entry key="fieldLabel" type="xstring" value="Shipping State/Province"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-53">
+                <entry key="fieldName" type="xstring" value="ShippingStreet"/>
+                <entry key="fieldLabel" type="xstring" value="Shipping Street"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-54">
+                <entry key="fieldName" type="xstring" value="ShippingPostalCode"/>
+                <entry key="fieldLabel" type="xstring" value="Shipping Zip/Postal Code"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-55">
+                <entry key="fieldName" type="xstring" value="BillingState"/>
+                <entry key="fieldLabel" type="xstring" value="State/Province"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-56">
+                <entry key="fieldName" type="xstring" value="BillingStreet"/>
+                <entry key="fieldLabel" type="xstring" value="Street"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-57">
+                <entry key="fieldName" type="xstring" value="Subsidiary__c"/>
+                <entry key="fieldLabel" type="xstring" value="Subsidiary"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-58">
+                <entry key="fieldName" type="xstring" value="SystemModstamp"/>
+                <entry key="fieldLabel" type="xstring" value="System Modstamp"/>
+                <entry key="fieldType" type="xstring" value="DATETIME"/>
+            </config>
+            <config key="field-59">
+                <entry key="fieldName" type="xstring" value="Target_Company_SIEVO__c"/>
+                <entry key="fieldLabel" type="xstring" value="Target Company SIEVO"/>
+                <entry key="fieldType" type="xstring" value="BOOLEAN"/>
+            </config>
+            <config key="field-60">
+                <entry key="fieldName" type="xstring" value="whatslly__Tuvis_Chat_Id__c"/>
+                <entry key="fieldLabel" type="xstring" value="Tuvis Chat Id"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-61">
+                <entry key="fieldName" type="xstring" value="whatslly__Whatslly_Person_Id__c"/>
+                <entry key="fieldLabel" type="xstring" value="Tuvis Person Id"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-62">
+                <entry key="fieldName" type="xstring" value="Vendor_Approved__c"/>
+                <entry key="fieldLabel" type="xstring" value="Vendor Approved"/>
+                <entry key="fieldType" type="xstring" value="BOOLEAN"/>
+            </config>
+            <config key="field-63">
+                <entry key="fieldName" type="xstring" value="VendorID__c"/>
+                <entry key="fieldLabel" type="xstring" value="VendorID"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-64">
+                <entry key="fieldName" type="xstring" value="Website"/>
+                <entry key="fieldLabel" type="xstring" value="Website"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+            <config key="field-65">
+                <entry key="fieldName" type="xstring" value="BillingPostalCode"/>
+                <entry key="fieldLabel" type="xstring" value="Zip/Postal Code"/>
+                <entry key="fieldType" type="xstring" value="STRING"/>
+            </config>
+        </config>
+        <entry key="where" type="xstring" isnull="true" value=""/>
+        <entry key="limit" type="xint" value="-1"/>
+        <entry key="display" type="xstring" value="TechnialName"/>
+    </config>
+    <config key="nodeAnnotation">
+        <entry key="text" type="xstring" value="account"/>
+        <entry key="contentType" type="xstring" value="text/plain"/>
+        <entry key="bgcolor" type="xint" value="16777215"/>
+        <entry key="x-coordinate" type="xint" value="0"/>
+        <entry key="y-coordinate" type="xint" value="0"/>
+        <entry key="width" type="xint" value="0"/>
+        <entry key="height" type="xint" value="0"/>
+        <entry key="alignment" type="xstring" value="CENTER"/>
+        <entry key="borderSize" type="xint" value="0"/>
+        <entry key="borderColor" type="xint" value="0"/>
+        <entry key="defFontSize" type="xint" value="-1"/>
+        <entry key="annotation-version" type="xint" value="20230412"/>
+        <config key="styles"/>
+    </config>
+    <entry key="customDescription" type="xstring" isnull="true" value=""/>
+    <entry key="state" type="xstring" value="EXECUTED"/>
+    <entry key="factory" type="xstring" value="org.knime.salesforce.simplequery.SalesforceSimpleQueryNodeFactory"/>
+    <entry key="node-name" type="xstring" value="Salesforce Simple Query"/>
+    <entry key="node-bundle-name" type="xstring" value="KNIME Salesforce Integration"/>
+    <entry key="node-bundle-symbolic-name" type="xstring" value="org.knime.salesforce"/>
+    <entry key="node-bundle-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
+    <entry key="node-bundle-version" type="xstring" value="5.4.1.v202501291500"/>
+    <entry key="node-feature-name" type="xstring" value="KNIME Salesforce Integration"/>
+    <entry key="node-feature-symbolic-name" type="xstring" value="org.knime.features.salesforce.feature.group"/>
+    <entry key="node-feature-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
+    <entry key="node-feature-version" type="xstring" value="5.4.1.v202501291500"/>
+    <config key="factory_settings"/>
+    <entry key="name" type="xstring" value="Salesforce Simple Query"/>
+    <entry key="hasContent" type="xboolean" value="true"/>
+    <entry key="isInactive" type="xboolean" value="false"/>
+    <config key="ports">
+        <config key="port_1">
+            <entry key="index" type="xint" value="1"/>
+            <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
+            <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
+            <entry key="port_object_summary" type="xstring" value="Rows: 9783, Cols: 66"/>
+            <entry key="port_dir_location" type="xstring" value="port_1"/>
+        </config>
+    </config>
+    <config key="filestores">
+        <entry key="file_store_location" type="xstring" isnull="true" value=""/>
+        <entry key="file_store_id" type="xstring" value="c2538bab-a0bd-40df-a366-6b31ff290fa1"/>
+    </config>
+</config>

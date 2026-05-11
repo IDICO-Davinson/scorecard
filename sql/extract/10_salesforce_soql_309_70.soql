@@ -1,0 +1,15 @@
+SELECT
+  Id,
+  Subject,
+  Who.Name,
+  CreatedDate,
+  EndDate,
+  Owner.Name,
+  EventSubtype,
+  status_event__c,
+  AccountId,
+  CreatedBy.Name,
+  Type,
+  Account.Netsuite_Name__c,
+  Account.Netsuite_ID__c
+FROM Event

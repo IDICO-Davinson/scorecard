@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns="http://www.knime.org/2008/09/XMLConfig" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.knime.org/2008/09/XMLConfig http://www.knime.org/XMLConfig_2008_09.xsd" key="settings.xml">
+    <entry key="node_file" type="xstring" value="settings.xml"/>
+    <config key="flow_stack"/>
+    <config key="internal_node_subsettings">
+        <entry key="memory_policy" type="xstring" value="CacheSmallInMemory"/>
+    </config>
+    <config key="model">
+        <config key="rules">
+            <entry key="array-size" type="xint" value="62"/>
+            <entry key="0" type="xstring" value="// enter ordered set of rules, e.g.:"/>
+            <entry key="1" type="xstring" value="// $double column name$ &gt; 5.0 =&gt; &quot;large&quot;"/>
+            <entry key="2" type="xstring" value="// $string column name$ LIKE &quot;*blue*&quot; =&gt; &quot;small and blue&quot;"/>
+            <entry key="3" type="xstring" value="// TRUE =&gt; &quot;default outcome&quot;"/>
+            <entry key="4" type="xstring" value="$customer_final$=&quot;900884289 STRACON INTERNATIONAL S A C&quot; =&gt;&quot;9008842899 STRACON INTERNATIONAL S A C&quot;"/>
+            <entry key="5" type="xstring" value="$customer_final$=&quot;946380008 CAP SA : COMPAÑIA MINERA DEL PACIFICO - CHILE&quot; =&gt;&quot;946380008 COMPAÑIA MINERA DEL PACIFICO - CHILE&quot;"/>
+            <entry key="6" type="xstring" value="$customer_final$=&quot;CUS17081 AJINOMOTO BRASIL&quot; =&gt;&quot;AJINOMOTO BRASIL&quot;"/>
+            <entry key="7" type="xstring" value="$customer_final$=&quot;20601129826 ALD AUTOMOTIVE PERU S.A.C.&quot; =&gt;&quot;ALD AUTOMOTIVE PERU S.A.C.&quot;"/>
+            <entry key="8" type="xstring" value="$customer_final$=&quot;CUS17043 ARTURO BISONO TORIBIO, SRL&quot; =&gt;&quot;ARTURO BISONO TORIBIO, SRL&quot;"/>
+            <entry key="9" type="xstring" value="$customer_final$=&quot;CUS17078 BASF BRASIL&quot; =&gt;&quot;BASF BRASIL&quot;"/>
+            <entry key="10" type="xstring" value="$customer_final$=&quot;CUS16997 CIBRA FERTILIZANTES&quot; =&gt;&quot;CIBRA FERTILIZANTES&quot;"/>
+            <entry key="11" type="xstring" value="$customer_final$=&quot;CUS17080 COLGATE PALMOLIVE BRASIL&quot; =&gt;&quot;COLGATE PALMOLIVE BRASIL&quot;"/>
+            <entry key="12" type="xstring" value="$customer_final$=&quot;CUS10121 CORRUPAC S.A&quot; =&gt;&quot;CUS10121 CORRUPAC S.A&quot;"/>
+            <entry key="13" type="xstring" value="$customer_final$=&quot;CUS10401 GRUPO SID : MERCASID&quot; =&gt;&quot;CUS10401 MERCASID&quot;"/>
+            <entry key="14" type="xstring" value="$customer_final$=&quot;CUS10554 GRUPO SID : INDUVECA, S.A.&quot; =&gt;&quot;CUS10554 INDUVECA, S.A.&quot;"/>
+            <entry key="15" type="xstring" value="$customer_final$=&quot;CUS10561 CENTRAL ROMANA CORPORATION, LTD. : COSTASUR DOMINICANA, S.A.&quot; =&gt;&quot;CUS10561 COSTASUR DOMINICANA, S.A.&quot;"/>
+            <entry key="16" type="xstring" value="$customer_final$=&quot;CUS11185 GLORIA S.A. : CEMENTOS YURA S.A.&quot; =&gt;&quot;CUS11185 CEMENTOS YURA S.A.&quot;"/>
+            <entry key="17" type="xstring" value="$customer_final$=&quot;CUS11292 HOLDING GRUPO BRECA : MINSUR S.A.&quot; =&gt;&quot;CUS11292 MINSUR S.A.&quot;"/>
+            <entry key="18" type="xstring" value="$customer_final$=&quot;CUS13200 COMPAÑIA DE MINAS BUENAVENTURA S.A.A. : EMPRESA DE GENERACION HUANZA S.A.&quot; =&gt;&quot;CUS13200 EMPRESA DE GENERACION HUANZA S.A.&quot;"/>
+            <entry key="19" type="xstring" value="$customer_final$=&quot;CUS13983 GRUPO NUTRESA SA : SERVICIOS NUTRESA S.A.S.&quot; =&gt;&quot;CUS13983 SERVICIOS NUTRESA S.A.S.&quot;"/>
+            <entry key="20" type="xstring" value="$customer_final$=&quot;CUS14755 FALABELLA : FALABELLA RETAIL S.A&quot; =&gt;&quot;CUS14755 FALABELLA RETAIL S.A&quot;"/>
+            <entry key="21" type="xstring" value="$customer_final$=&quot;CUS14843 PROMIGAS S.A&quot; =&gt;&quot;CUS14843 PROMIGAS S.A&quot;"/>
+            <entry key="22" type="xstring" value="$customer_final$=&quot;CUS15769 VOTORANTIM SA : VOTORANTIM CIMENTOS SA-UNIT&quot; =&gt;&quot;CUS15769 VOTORANTIM CIMENTOS SA-UNIT&quot;"/>
+            <entry key="23" type="xstring" value="$customer_final$=&quot;CUS16388 BRF SA : BRF&quot; =&gt;&quot;CUS16388 BRF&quot;"/>
+            <entry key="24" type="xstring" value="$customer_final$=&quot;CUS16429 EGE ITABO, S.A. : AES ANDRES DR, S.A.&quot; =&gt;&quot;CUS16429 AES ANDRES DR, S.A.&quot;"/>
+            <entry key="25" type="xstring" value="$customer_final$=&quot;CUS16553 BICECORP S.A. : BANCO BICE&quot; =&gt;&quot;CUS16553 BANCO BICE&quot;"/>
+            <entry key="26" type="xstring" value="$customer_final$=&quot;CUS16567 BBVA PERU&quot; =&gt;&quot;CUS16567 BBVA PERU&quot;"/>
+            <entry key="27" type="xstring" value="$customer_final$=&quot;CUS16659 CBC : BELIV COMPANY&quot; =&gt;&quot;CUS16659 BELIV COMPANY&quot;"/>
+            <entry key="28" type="xstring" value="$customer_final$=&quot;CUS16753 ENFRAGEN, LLC : ALTERNEGY S.A.&quot; =&gt;&quot;CUS16753 ALTERNEGY S.A.&quot;"/>
+            <entry key="29" type="xstring" value="$customer_final$=&quot;CUS16754 CAÑA BRAVA - GRUPO ROMERO&quot; =&gt;&quot;CUS16754 CAÑA BRAVA - GRUPO ROMERO&quot;"/>
+            <entry key="30" type="xstring" value="$customer_final$=&quot;CUS16768 EMPRESA GENERADORA DE ELECTRICIDAD HAINA, S.A. : SIBA ENERGY CORPORATION&quot; =&gt;&quot;CUS16768 SIBA ENERGY CORPORATION&quot;"/>
+            <entry key="31" type="xstring" value="$customer_final$=&quot;CUS16868 GRUPO TRINITY : GRUPO HEROICA S.A.S&quot; =&gt;&quot;CUS16868 GRUPO HEROICA S.A.S&quot;"/>
+            <entry key="32" type="xstring" value="$customer_final$=&quot;CUS16872 GRUPO TRINITY : SUPERPACK S.A.S&quot; =&gt;&quot;CUS16872 SUPERPACK S.A.S&quot;"/>
+            <entry key="33" type="xstring" value="$customer_final$=&quot;CUS16891 BREDENMASTER S.A.&quot; =&gt;&quot;CUS16891 BREDENMASTER S.A.&quot;"/>
+            <entry key="34" type="xstring" value="$customer_final$=&quot;CUS16914 PILOTES TERRATEST&quot; =&gt;&quot;CUS16914 PILOTES TERRATEST&quot;"/>
+            <entry key="35" type="xstring" value="$customer_final$=&quot;CUS16915 ABBOTT LABORATORIES DE CHILE LTDA&quot; =&gt;&quot;CUS16915 ABBOTT LABORATORIES DE CHILE LTDA&quot;"/>
+            <entry key="36" type="xstring" value="$customer_final$=&quot;CUS16928 CAMARA DE COMERCIO DE LIMA&quot; =&gt;&quot;CUS16928 CAMARA DE COMERCIO DE LIMA&quot;"/>
+            <entry key="37" type="xstring" value="$customer_final$=&quot;CUS16929 SOCIEDAD GEOLOGICA DEL PERU&quot; =&gt;&quot;CUS16929 SOCIEDAD GEOLOGICA DEL PERU&quot;"/>
+            <entry key="38" type="xstring" value="$customer_final$=&quot;CUS16931 SCOTIABANK GLOBAL&quot; =&gt;&quot;CUS16931 SCOTIABANK GLOBAL&quot;"/>
+            <entry key="39" type="xstring" value="$customer_final$=&quot;CUS16934 GRUPO ESTRELLA : ACERO ESTRELLA&quot; =&gt;&quot;CUS16934 ACERO ESTRELLA&quot;"/>
+            <entry key="40" type="xstring" value="$customer_final$=&quot;CUS16942 ARAUCO S.A&quot; =&gt;&quot;CUS16943 ARAUCO S.A&quot;"/>
+            <entry key="41" type="xstring" value="$customer_final$=&quot;CUS16944 PETROMOVIL, S.A&quot; =&gt;&quot;CUS16944 PETROMOVIL, S.A&quot;"/>
+            <entry key="42" type="xstring" value="$customer_final$=&quot;TEST DFST 03 05 2024&quot; =&gt;&quot;CUS16955 TEST DFST 03 05 2024&quot;"/>
+            <entry key="43" type="xstring" value="$customer_final$=&quot;CUS16997 CIBRA FERTILIZANTES&quot; =&gt;&quot;CUS16997 CIBRA FERTILIZANTES&quot;"/>
+            <entry key="44" type="xstring" value="$customer_final$=&quot;CUS17072 COCA COLA ANDINA CHILE&quot; =&gt;&quot;CUS17072 COCA COLA ANDINA CHILE&quot;"/>
+            <entry key="45" type="xstring" value="$customer_final$=&quot;CUS16986 ENEX PARAGUAY S.R.L&quot; =&gt;&quot;ENEX PARAGUAY S.R.L&quot;"/>
+            <entry key="46" type="xstring" value="$customer_final$=&quot;CUS16994 ENFRAGEN, LLC : ENFRAGEN CHILE SPA&quot; =&gt;&quot;ENFRAGEN CHILE SPA&quot;"/>
+            <entry key="47" type="xstring" value="$customer_final$=&quot;CUS16989 GE HEALTHCARE COLOMBIA S.A.S.&quot; =&gt;&quot;GE HEALTHCARE COLOMBIA S.A.S.&quot;"/>
+            <entry key="48" type="xstring" value="$customer_final$=&quot;CUS17048 GRUPO BOCEL&quot; =&gt;&quot;GRUPO BOCEL&quot;"/>
+            <entry key="49" type="xstring" value="$customer_final$=&quot;CUS17053 GRUPO HUMANO&quot; =&gt;&quot;GRUPO HUMANO&quot;"/>
+            <entry key="50" type="xstring" value="$customer_final$=&quot;CUS17020 GRUPO PETRÓPOLIS LTDA&quot; =&gt;&quot;GRUPO PETRÓPOLIS LTDA&quot;"/>
+            <entry key="51" type="xstring" value="$customer_final$=&quot;CUS17054 IFOOD&quot; =&gt;&quot;IFOOD&quot;"/>
+            <entry key="52" type="xstring" value="$customer_final$=&quot;891300241 MANUELITA S.A&quot; =&gt;&quot;MANUELITA S.A&quot;"/>
+            <entry key="53" type="xstring" value="$customer_final$=&quot;CUS17017 SODEXO S.A.S&quot; =&gt;&quot;SODEXO S.A.S&quot;"/>
+            <entry key="54" type="xstring" value="$customer_final$=&quot;CUS17065 TRANSAGRICOLA SRL&quot; =&gt;&quot;TRANSAGRICOLA SRL&quot;"/>
+            <entry key="55" type="xstring" value="$customer_final$=&quot;VEN20208 ASOCIACION DE INDUSTRIALES DE ANTOFAGASTA SICEP&quot; =&gt;&quot;VEN20208 ASOCIACION DE INDUSTRIALES DE ANTOFAGASTA SICEP&quot;"/>
+            <entry key="56" type="xstring" value="$customer_final$=&quot;VEN26773 SCAN GLOBAL LOGISTICS&quot; =&gt;&quot;VEN26773 SCAN GLOBAL LOGISTICS&quot;"/>
+            <entry key="57" type="xstring" value="$customer_final$=&quot;VEN26774 LOGINSA&quot; =&gt;&quot;VEN26774 LOGINSA&quot;"/>
+            <entry key="58" type="xstring" value="$customer_final$=&quot;VEN26776 EECOL INDUSTRIAL ELECTRIC SUDAMERICA LIMITADA&quot; =&gt;&quot;VEN26776 EECOL INDUSTRIAL ELECTRIC SUDAMERICA LIMITADA&quot;"/>
+            <entry key="59" type="xstring" value="$customer_final$=&quot;VEN27207 TEST ERBESSD INSTRUMENTS TECHNOLOGIES INC&quot; =&gt;&quot;VEN27207 TEST ERBESSD INSTRUMENTS TECHNOLOGIES INC&quot;"/>
+            <entry key="60" type="xstring" value="$customer_final$=&quot;CUS17009 VOLKSWAGEN BRASIL&quot; =&gt;&quot;VOLKSWAGEN BRASIL&quot;"/>
+            <entry key="61" type="xstring" value="TRUE =&gt;$customer_final$"/>
+        </config>
+        <entry key="new-column-name" type="xstring" value="prediction"/>
+        <entry key="replace-column-name" type="xstring" value="customer_final"/>
+        <entry key="append-column" type="xboolean" value="false"/>
+        <entry key="disallowLongOutputForCompatibility" type="xboolean" value="false"/>
+    </config>
+    <entry key="customDescription" type="xstring" isnull="true" value=""/>
+    <entry key="state" type="xstring" value="EXECUTED"/>
+    <entry key="factory" type="xstring" value="org.knime.base.node.rules.engine.RuleEngineNodeFactory"/>
+    <entry key="node-name" type="xstring" value="Rule Engine"/>
+    <entry key="node-bundle-name" type="xstring" value="KNIME Java Snippet Nodes"/>
+    <entry key="node-bundle-symbolic-name" type="xstring" value="org.knime.jsnippets"/>
+    <entry key="node-bundle-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
+    <entry key="node-bundle-version" type="xstring" value="5.4.3.v202503031608"/>
+    <entry key="node-feature-name" type="xstring" value="KNIME Javasnippet"/>
+    <entry key="node-feature-symbolic-name" type="xstring" value="org.knime.features.javasnippet.feature.group"/>
+    <entry key="node-feature-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
+    <entry key="node-feature-version" type="xstring" value="5.4.3.v202503031608"/>
+    <config key="factory_settings"/>
+    <entry key="name" type="xstring" value="Rule Engine"/>
+    <entry key="hasContent" type="xboolean" value="true"/>
+    <entry key="isInactive" type="xboolean" value="false"/>
+    <config key="ports">
+        <config key="port_1">
+            <entry key="index" type="xint" value="1"/>
+            <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
+            <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
+            <entry key="port_object_summary" type="xstring" value="Rows: 5779, Cols: 2"/>
+            <entry key="port_dir_location" type="xstring" value="port_1"/>
+        </config>
+    </config>
+    <config key="filestores">
+        <entry key="file_store_location" type="xstring" isnull="true" value=""/>
+        <entry key="file_store_id" type="xstring" value="5d0afd0f-2c9a-434e-b14e-be5836a8551d"/>
+    </config>
+</config>

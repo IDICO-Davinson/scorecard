@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns="http://www.knime.org/2008/09/XMLConfig" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.knime.org/2008/09/XMLConfig http://www.knime.org/XMLConfig_2008_09.xsd" key="settings.xml">
+    <entry key="node_file" type="xstring" value="settings.xml"/>
+    <config key="flow_stack"/>
+    <config key="internal_node_subsettings">
+        <entry key="memory_policy" type="xstring" value="CacheSmallInMemory"/>
+    </config>
+    <config key="model">
+        <entry key="sql_statement" type="xstring" value="SELECT%%00010t.id AS &quot;Internal Id&quot;,%%00010(SELECT TOP 1 BUILTIN.DF(tl.subsidiary)%%00010FROM transactionline tl WHERE tl.transaction = t.id%%00010AND tl.subsidiary IS NOT NULL) AS &quot;Subsidiary&quot;,%%00010t.createddate AS &quot;Date Created&quot;,%%00010t.trandate AS &quot;Date&quot;,%%00010t.source AS &quot;Source&quot;,%%00010--t.type AS &quot;Type&quot;,%%00010CASE%%00010WHEN t.type = 'Opprtnty' THEN 'Opportunity'%%00010WHEN t.type = 'Estimate' THEN 'Quote'%%00010WHEN t.type = 'SalesOrd' THEN 'Sales Order'%%00010END AS &quot;Type&quot;,%%00010t.tranid AS &quot;Document Number&quot;,%%00010ts.name AS &quot;Status&quot;,%%00010BUILTIN.DF(t.custbody_evol_idico_services_campo) AS &quot;Idico Service&quot;,%%00010e.firstname || ' ' || e.lastname AS &quot;Sales Rep&quot;,%%00010--BUILTIN.DF(t.entity) AS &quot;Customer&quot;,%%00010CASE%%00010WHEN c.parent IS NOT NULL THEN BUILTIN.DF(c.entityid) || ' ' || BUILTIN.DF(pc.companyname) || ' : ' || BUILTIN.DF(c.companyname)%%00010ELSE BUILTIN.DF(c.entityid) || ' ' || BUILTIN.DF(c.companyname)%%00010END AS &quot;Customer&quot;,%%00010CASE%%00010WHEN c.custentity25 = 'F' THEN 'No'%%00010ELSE 'Yes'%%00010END AS &quot;Abm Target&quot;,%%00010BUILTIN.DF(t.custbody_evol_quote_to) AS &quot;Quote To&quot;,%%00010BUILTIN.DF(t.currency) AS &quot;Currency&quot;,%%00010t.foreigntotal AS &quot;Amount (Foreign Currency)&quot;,%%00010(t.foreigntotal * t.exchangerate) AS &quot;Net Amount Usd&quot;,%%00010--t.taxtotal AS &quot;Tax Total&quot;,%%00010(t.taxtotal * t.exchangerate) AS &quot;Tax Total Usd&quot;,%%00010t.custbody_evol_total_freight_price AS &quot;Total Freight Price&quot;,%%00010(t.custbody_evol_total_freight_price * t.exchangerate) AS &quot;Total Freight Usd&quot;,%%00010t.custbody3 AS &quot;Items Gpp&quot;,%%00010t.custbody_items_g_profit_pc_vrq_cost AS &quot;Items Gpp (Vrq Cost)&quot;,%%00010t.custbody5 AS &quot;Gp Amount (Fi)&quot;,%%00010(t.custbody5 * t.exchangerate) AS &quot;Gp Amount (Fi) Usd&quot;,%%00010t.custbody_evol_gross_profit_percent AS &quot;Gpp (Fi)&quot;,%%00010t.custbodygross_profit_amt_fr_vc AS &quot;Gp Amount (Fi) Vc&quot;,%%00010(t.custbodygross_profit_amt_fr_vc * t.exchangerate) AS &quot;Gp Amount (Fi) Vc Usd&quot;,%%00010t.custbody_gross_profit_percent_final_vc AS &quot;Gpp (Fi) Vc&quot;,%%00010BUILTIN.DF(t.custbody_evol_freight_as) AS &quot;Freight As&quot;,%%00010t.custbody_evol_only_budget AS &quot;Tran Only Budget&quot;,%%00010t.custbody_transaccion_chile AS &quot;Transaccion Chile&quot;,%%00010BUILTIN.DF(cabea.country) AS &quot;Billing Country&quot;,%%00010BUILTIN.DF(sabea.country) as &quot;SHIPPING COUNTRY&quot;,%%00010t.custbody7 AS &quot;Duplicate&quot;,%%00010BUILTIN.DF(t.entitystatus) AS &quot;Loss Reason&quot;,%%00010t.custbody_create_by_agent AS &quot;Created by Agent&quot;,%%00010BUILTIN.DF(c.custentity10) as &quot;Customer Type&quot;,%%00010t.title AS Title,%%00010BUILTIN.DF(t.custbody_inc) AS &quot;INCOTERM 2020&quot;,%%00010BUILTIN.DF(t.custbody_city) AS &quot;INCOTERM CITY&quot;,%%00010t.custbody_total_items_price_usd AS &quot;TOTAL ITEM PRICE USD&quot;,%%00010t.custbody_total_freight_price_usd AS &quot;TOTAL FREIGHT PRICE USD&quot;,%%00010t.custbody_final_gm_item_freight AS &quot;FINAL GM ITEMS + FREIGHT&quot;%%00010FROM transaction t%%00010INNER JOIN customer c ON c.id = t.entity%%00010LEFT JOIN customer pc ON pc.id = c.parent%%00010INNER JOIN transactionStatus ts ON ts.id = t.status AND ts.trantype = t.type%%00010LEFT JOIN customerAddressbook cab ON cab.entity = c.id AND cab.defaultbilling = 'T'%%00010LEFT JOIN customerAddressbookEntityAddress cabea ON cabea.nkey = cab.addressbookaddress%%00010LEFT JOIN customerAddressbook sab ON sab.entity = c.id AND sab.defaultshipping = 'T'%%00010LEFT JOIN customerAddressbookEntityAddress sabea ON sabea.nkey = sab.addressbookaddress%%00010INNER JOIN employee e ON e.id = t.employee%%00010WHERE t.type IN ('Opprtnty', 'Estimate', 'SalesOrd')%%00010 "/>
+        <config key="external_to_knime_mapping_Internals">
+            <entry key="SettingsModelID" type="xstring" value="SMID_dataTypeMapping"/>
+            <entry key="EnabledStatus" type="xboolean" value="true"/>
+        </config>
+        <config key="external_to_knime_mapping"/>
+    </config>
+    <entry key="customDescription" type="xstring" isnull="true" value=""/>
+    <entry key="state" type="xstring" value="EXECUTED"/>
+    <entry key="factory" type="xstring" value="org.knime.database.node.io.reader.query.DBQueryReaderNodeFactory"/>
+    <entry key="node-name" type="xstring" value="DB Query Reader"/>
+    <entry key="node-bundle-name" type="xstring" value="KNIME database nodes"/>
+    <entry key="node-bundle-symbolic-name" type="xstring" value="org.knime.database.nodes"/>
+    <entry key="node-bundle-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
+    <entry key="node-bundle-version" type="xstring" value="5.4.1.v202501291459"/>
+    <entry key="node-feature-name" type="xstring" value="KNIME Database"/>
+    <entry key="node-feature-symbolic-name" type="xstring" value="org.knime.features.database.feature.group"/>
+    <entry key="node-feature-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
+    <entry key="node-feature-version" type="xstring" value="5.4.4.v202504301444"/>
+    <config key="factory_settings"/>
+    <entry key="name" type="xstring" value="DB Query Reader"/>
+    <entry key="hasContent" type="xboolean" value="true"/>
+    <entry key="isInactive" type="xboolean" value="false"/>
+    <config key="ports">
+        <config key="port_1">
+            <entry key="index" type="xint" value="1"/>
+            <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
+            <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
+            <entry key="port_object_summary" type="xstring" value="Rows: 42357, Cols: 42"/>
+            <entry key="port_dir_location" type="xstring" value="port_1"/>
+        </config>
+    </config>
+    <config key="filestores">
+        <entry key="file_store_location" type="xstring" isnull="true" value=""/>
+        <entry key="file_store_id" type="xstring" value="bdcca1cd-5b63-4ebd-bfe6-90bee8aa7e89"/>
+    </config>
+</config>

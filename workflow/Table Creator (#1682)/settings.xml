@@ -1,0 +1,621 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns="http://www.knime.org/2008/09/XMLConfig" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.knime.org/2008/09/XMLConfig http://www.knime.org/XMLConfig_2008_09.xsd" key="settings.xml">
+    <entry key="node_file" type="xstring" value="settings.xml"/>
+    <config key="flow_stack"/>
+    <config key="internal_node_subsettings">
+        <entry key="memory_policy" type="xstring" value="CacheSmallInMemory"/>
+    </config>
+    <config key="model">
+        <config key="rowIndices">
+            <entry key="array-size" type="xint" value="176"/>
+            <entry key="0" type="xint" value="0"/>
+            <entry key="1" type="xint" value="0"/>
+            <entry key="2" type="xint" value="1"/>
+            <entry key="3" type="xint" value="1"/>
+            <entry key="4" type="xint" value="2"/>
+            <entry key="5" type="xint" value="2"/>
+            <entry key="6" type="xint" value="3"/>
+            <entry key="7" type="xint" value="3"/>
+            <entry key="8" type="xint" value="4"/>
+            <entry key="9" type="xint" value="4"/>
+            <entry key="10" type="xint" value="5"/>
+            <entry key="11" type="xint" value="5"/>
+            <entry key="12" type="xint" value="6"/>
+            <entry key="13" type="xint" value="6"/>
+            <entry key="14" type="xint" value="7"/>
+            <entry key="15" type="xint" value="7"/>
+            <entry key="16" type="xint" value="8"/>
+            <entry key="17" type="xint" value="8"/>
+            <entry key="18" type="xint" value="9"/>
+            <entry key="19" type="xint" value="9"/>
+            <entry key="20" type="xint" value="10"/>
+            <entry key="21" type="xint" value="10"/>
+            <entry key="22" type="xint" value="11"/>
+            <entry key="23" type="xint" value="11"/>
+            <entry key="24" type="xint" value="12"/>
+            <entry key="25" type="xint" value="12"/>
+            <entry key="26" type="xint" value="13"/>
+            <entry key="27" type="xint" value="13"/>
+            <entry key="28" type="xint" value="14"/>
+            <entry key="29" type="xint" value="14"/>
+            <entry key="30" type="xint" value="15"/>
+            <entry key="31" type="xint" value="15"/>
+            <entry key="32" type="xint" value="16"/>
+            <entry key="33" type="xint" value="16"/>
+            <entry key="34" type="xint" value="17"/>
+            <entry key="35" type="xint" value="17"/>
+            <entry key="36" type="xint" value="18"/>
+            <entry key="37" type="xint" value="18"/>
+            <entry key="38" type="xint" value="19"/>
+            <entry key="39" type="xint" value="19"/>
+            <entry key="40" type="xint" value="20"/>
+            <entry key="41" type="xint" value="20"/>
+            <entry key="42" type="xint" value="21"/>
+            <entry key="43" type="xint" value="21"/>
+            <entry key="44" type="xint" value="22"/>
+            <entry key="45" type="xint" value="22"/>
+            <entry key="46" type="xint" value="23"/>
+            <entry key="47" type="xint" value="23"/>
+            <entry key="48" type="xint" value="24"/>
+            <entry key="49" type="xint" value="24"/>
+            <entry key="50" type="xint" value="25"/>
+            <entry key="51" type="xint" value="25"/>
+            <entry key="52" type="xint" value="26"/>
+            <entry key="53" type="xint" value="26"/>
+            <entry key="54" type="xint" value="27"/>
+            <entry key="55" type="xint" value="27"/>
+            <entry key="56" type="xint" value="28"/>
+            <entry key="57" type="xint" value="28"/>
+            <entry key="58" type="xint" value="29"/>
+            <entry key="59" type="xint" value="29"/>
+            <entry key="60" type="xint" value="30"/>
+            <entry key="61" type="xint" value="30"/>
+            <entry key="62" type="xint" value="31"/>
+            <entry key="63" type="xint" value="31"/>
+            <entry key="64" type="xint" value="32"/>
+            <entry key="65" type="xint" value="32"/>
+            <entry key="66" type="xint" value="33"/>
+            <entry key="67" type="xint" value="33"/>
+            <entry key="68" type="xint" value="34"/>
+            <entry key="69" type="xint" value="34"/>
+            <entry key="70" type="xint" value="35"/>
+            <entry key="71" type="xint" value="35"/>
+            <entry key="72" type="xint" value="36"/>
+            <entry key="73" type="xint" value="36"/>
+            <entry key="74" type="xint" value="37"/>
+            <entry key="75" type="xint" value="37"/>
+            <entry key="76" type="xint" value="38"/>
+            <entry key="77" type="xint" value="38"/>
+            <entry key="78" type="xint" value="39"/>
+            <entry key="79" type="xint" value="39"/>
+            <entry key="80" type="xint" value="40"/>
+            <entry key="81" type="xint" value="40"/>
+            <entry key="82" type="xint" value="41"/>
+            <entry key="83" type="xint" value="41"/>
+            <entry key="84" type="xint" value="42"/>
+            <entry key="85" type="xint" value="42"/>
+            <entry key="86" type="xint" value="43"/>
+            <entry key="87" type="xint" value="43"/>
+            <entry key="88" type="xint" value="44"/>
+            <entry key="89" type="xint" value="44"/>
+            <entry key="90" type="xint" value="45"/>
+            <entry key="91" type="xint" value="45"/>
+            <entry key="92" type="xint" value="46"/>
+            <entry key="93" type="xint" value="46"/>
+            <entry key="94" type="xint" value="47"/>
+            <entry key="95" type="xint" value="47"/>
+            <entry key="96" type="xint" value="48"/>
+            <entry key="97" type="xint" value="48"/>
+            <entry key="98" type="xint" value="49"/>
+            <entry key="99" type="xint" value="49"/>
+            <entry key="100" type="xint" value="50"/>
+            <entry key="101" type="xint" value="50"/>
+            <entry key="102" type="xint" value="51"/>
+            <entry key="103" type="xint" value="51"/>
+            <entry key="104" type="xint" value="52"/>
+            <entry key="105" type="xint" value="52"/>
+            <entry key="106" type="xint" value="53"/>
+            <entry key="107" type="xint" value="53"/>
+            <entry key="108" type="xint" value="54"/>
+            <entry key="109" type="xint" value="54"/>
+            <entry key="110" type="xint" value="55"/>
+            <entry key="111" type="xint" value="55"/>
+            <entry key="112" type="xint" value="56"/>
+            <entry key="113" type="xint" value="56"/>
+            <entry key="114" type="xint" value="57"/>
+            <entry key="115" type="xint" value="57"/>
+            <entry key="116" type="xint" value="58"/>
+            <entry key="117" type="xint" value="58"/>
+            <entry key="118" type="xint" value="59"/>
+            <entry key="119" type="xint" value="59"/>
+            <entry key="120" type="xint" value="60"/>
+            <entry key="121" type="xint" value="60"/>
+            <entry key="122" type="xint" value="61"/>
+            <entry key="123" type="xint" value="61"/>
+            <entry key="124" type="xint" value="62"/>
+            <entry key="125" type="xint" value="62"/>
+            <entry key="126" type="xint" value="63"/>
+            <entry key="127" type="xint" value="63"/>
+            <entry key="128" type="xint" value="64"/>
+            <entry key="129" type="xint" value="64"/>
+            <entry key="130" type="xint" value="65"/>
+            <entry key="131" type="xint" value="65"/>
+            <entry key="132" type="xint" value="66"/>
+            <entry key="133" type="xint" value="66"/>
+            <entry key="134" type="xint" value="67"/>
+            <entry key="135" type="xint" value="67"/>
+            <entry key="136" type="xint" value="68"/>
+            <entry key="137" type="xint" value="68"/>
+            <entry key="138" type="xint" value="69"/>
+            <entry key="139" type="xint" value="69"/>
+            <entry key="140" type="xint" value="70"/>
+            <entry key="141" type="xint" value="70"/>
+            <entry key="142" type="xint" value="71"/>
+            <entry key="143" type="xint" value="71"/>
+            <entry key="144" type="xint" value="72"/>
+            <entry key="145" type="xint" value="72"/>
+            <entry key="146" type="xint" value="73"/>
+            <entry key="147" type="xint" value="73"/>
+            <entry key="148" type="xint" value="74"/>
+            <entry key="149" type="xint" value="74"/>
+            <entry key="150" type="xint" value="75"/>
+            <entry key="151" type="xint" value="75"/>
+            <entry key="152" type="xint" value="76"/>
+            <entry key="153" type="xint" value="76"/>
+            <entry key="154" type="xint" value="77"/>
+            <entry key="155" type="xint" value="77"/>
+            <entry key="156" type="xint" value="78"/>
+            <entry key="157" type="xint" value="78"/>
+            <entry key="158" type="xint" value="79"/>
+            <entry key="159" type="xint" value="79"/>
+            <entry key="160" type="xint" value="80"/>
+            <entry key="161" type="xint" value="80"/>
+            <entry key="162" type="xint" value="81"/>
+            <entry key="163" type="xint" value="81"/>
+            <entry key="164" type="xint" value="82"/>
+            <entry key="165" type="xint" value="82"/>
+            <entry key="166" type="xint" value="83"/>
+            <entry key="167" type="xint" value="83"/>
+            <entry key="168" type="xint" value="84"/>
+            <entry key="169" type="xint" value="84"/>
+            <entry key="170" type="xint" value="85"/>
+            <entry key="171" type="xint" value="85"/>
+            <entry key="172" type="xint" value="86"/>
+            <entry key="173" type="xint" value="86"/>
+            <entry key="174" type="xint" value="87"/>
+            <entry key="175" type="xint" value="87"/>
+        </config>
+        <config key="columnIndices">
+            <entry key="array-size" type="xint" value="176"/>
+            <entry key="0" type="xint" value="0"/>
+            <entry key="1" type="xint" value="1"/>
+            <entry key="2" type="xint" value="0"/>
+            <entry key="3" type="xint" value="1"/>
+            <entry key="4" type="xint" value="0"/>
+            <entry key="5" type="xint" value="1"/>
+            <entry key="6" type="xint" value="0"/>
+            <entry key="7" type="xint" value="1"/>
+            <entry key="8" type="xint" value="0"/>
+            <entry key="9" type="xint" value="1"/>
+            <entry key="10" type="xint" value="0"/>
+            <entry key="11" type="xint" value="1"/>
+            <entry key="12" type="xint" value="0"/>
+            <entry key="13" type="xint" value="1"/>
+            <entry key="14" type="xint" value="0"/>
+            <entry key="15" type="xint" value="1"/>
+            <entry key="16" type="xint" value="0"/>
+            <entry key="17" type="xint" value="1"/>
+            <entry key="18" type="xint" value="0"/>
+            <entry key="19" type="xint" value="1"/>
+            <entry key="20" type="xint" value="0"/>
+            <entry key="21" type="xint" value="1"/>
+            <entry key="22" type="xint" value="0"/>
+            <entry key="23" type="xint" value="1"/>
+            <entry key="24" type="xint" value="0"/>
+            <entry key="25" type="xint" value="1"/>
+            <entry key="26" type="xint" value="0"/>
+            <entry key="27" type="xint" value="1"/>
+            <entry key="28" type="xint" value="0"/>
+            <entry key="29" type="xint" value="1"/>
+            <entry key="30" type="xint" value="0"/>
+            <entry key="31" type="xint" value="1"/>
+            <entry key="32" type="xint" value="0"/>
+            <entry key="33" type="xint" value="1"/>
+            <entry key="34" type="xint" value="0"/>
+            <entry key="35" type="xint" value="1"/>
+            <entry key="36" type="xint" value="0"/>
+            <entry key="37" type="xint" value="1"/>
+            <entry key="38" type="xint" value="0"/>
+            <entry key="39" type="xint" value="1"/>
+            <entry key="40" type="xint" value="0"/>
+            <entry key="41" type="xint" value="1"/>
+            <entry key="42" type="xint" value="0"/>
+            <entry key="43" type="xint" value="1"/>
+            <entry key="44" type="xint" value="0"/>
+            <entry key="45" type="xint" value="1"/>
+            <entry key="46" type="xint" value="0"/>
+            <entry key="47" type="xint" value="1"/>
+            <entry key="48" type="xint" value="0"/>
+            <entry key="49" type="xint" value="1"/>
+            <entry key="50" type="xint" value="0"/>
+            <entry key="51" type="xint" value="1"/>
+            <entry key="52" type="xint" value="0"/>
+            <entry key="53" type="xint" value="1"/>
+            <entry key="54" type="xint" value="0"/>
+            <entry key="55" type="xint" value="1"/>
+            <entry key="56" type="xint" value="0"/>
+            <entry key="57" type="xint" value="1"/>
+            <entry key="58" type="xint" value="0"/>
+            <entry key="59" type="xint" value="1"/>
+            <entry key="60" type="xint" value="0"/>
+            <entry key="61" type="xint" value="1"/>
+            <entry key="62" type="xint" value="0"/>
+            <entry key="63" type="xint" value="1"/>
+            <entry key="64" type="xint" value="0"/>
+            <entry key="65" type="xint" value="1"/>
+            <entry key="66" type="xint" value="0"/>
+            <entry key="67" type="xint" value="1"/>
+            <entry key="68" type="xint" value="0"/>
+            <entry key="69" type="xint" value="1"/>
+            <entry key="70" type="xint" value="0"/>
+            <entry key="71" type="xint" value="1"/>
+            <entry key="72" type="xint" value="0"/>
+            <entry key="73" type="xint" value="1"/>
+            <entry key="74" type="xint" value="0"/>
+            <entry key="75" type="xint" value="1"/>
+            <entry key="76" type="xint" value="0"/>
+            <entry key="77" type="xint" value="1"/>
+            <entry key="78" type="xint" value="0"/>
+            <entry key="79" type="xint" value="1"/>
+            <entry key="80" type="xint" value="0"/>
+            <entry key="81" type="xint" value="1"/>
+            <entry key="82" type="xint" value="0"/>
+            <entry key="83" type="xint" value="1"/>
+            <entry key="84" type="xint" value="0"/>
+            <entry key="85" type="xint" value="1"/>
+            <entry key="86" type="xint" value="0"/>
+            <entry key="87" type="xint" value="1"/>
+            <entry key="88" type="xint" value="0"/>
+            <entry key="89" type="xint" value="1"/>
+            <entry key="90" type="xint" value="0"/>
+            <entry key="91" type="xint" value="1"/>
+            <entry key="92" type="xint" value="0"/>
+            <entry key="93" type="xint" value="1"/>
+            <entry key="94" type="xint" value="0"/>
+            <entry key="95" type="xint" value="1"/>
+            <entry key="96" type="xint" value="0"/>
+            <entry key="97" type="xint" value="1"/>
+            <entry key="98" type="xint" value="0"/>
+            <entry key="99" type="xint" value="1"/>
+            <entry key="100" type="xint" value="0"/>
+            <entry key="101" type="xint" value="1"/>
+            <entry key="102" type="xint" value="0"/>
+            <entry key="103" type="xint" value="1"/>
+            <entry key="104" type="xint" value="0"/>
+            <entry key="105" type="xint" value="1"/>
+            <entry key="106" type="xint" value="0"/>
+            <entry key="107" type="xint" value="1"/>
+            <entry key="108" type="xint" value="0"/>
+            <entry key="109" type="xint" value="1"/>
+            <entry key="110" type="xint" value="0"/>
+            <entry key="111" type="xint" value="1"/>
+            <entry key="112" type="xint" value="0"/>
+            <entry key="113" type="xint" value="1"/>
+            <entry key="114" type="xint" value="0"/>
+            <entry key="115" type="xint" value="1"/>
+            <entry key="116" type="xint" value="0"/>
+            <entry key="117" type="xint" value="1"/>
+            <entry key="118" type="xint" value="0"/>
+            <entry key="119" type="xint" value="1"/>
+            <entry key="120" type="xint" value="0"/>
+            <entry key="121" type="xint" value="1"/>
+            <entry key="122" type="xint" value="0"/>
+            <entry key="123" type="xint" value="1"/>
+            <entry key="124" type="xint" value="0"/>
+            <entry key="125" type="xint" value="1"/>
+            <entry key="126" type="xint" value="0"/>
+            <entry key="127" type="xint" value="1"/>
+            <entry key="128" type="xint" value="0"/>
+            <entry key="129" type="xint" value="1"/>
+            <entry key="130" type="xint" value="0"/>
+            <entry key="131" type="xint" value="1"/>
+            <entry key="132" type="xint" value="0"/>
+            <entry key="133" type="xint" value="1"/>
+            <entry key="134" type="xint" value="0"/>
+            <entry key="135" type="xint" value="1"/>
+            <entry key="136" type="xint" value="0"/>
+            <entry key="137" type="xint" value="1"/>
+            <entry key="138" type="xint" value="0"/>
+            <entry key="139" type="xint" value="1"/>
+            <entry key="140" type="xint" value="0"/>
+            <entry key="141" type="xint" value="1"/>
+            <entry key="142" type="xint" value="0"/>
+            <entry key="143" type="xint" value="1"/>
+            <entry key="144" type="xint" value="0"/>
+            <entry key="145" type="xint" value="1"/>
+            <entry key="146" type="xint" value="0"/>
+            <entry key="147" type="xint" value="1"/>
+            <entry key="148" type="xint" value="0"/>
+            <entry key="149" type="xint" value="1"/>
+            <entry key="150" type="xint" value="0"/>
+            <entry key="151" type="xint" value="1"/>
+            <entry key="152" type="xint" value="0"/>
+            <entry key="153" type="xint" value="1"/>
+            <entry key="154" type="xint" value="0"/>
+            <entry key="155" type="xint" value="1"/>
+            <entry key="156" type="xint" value="0"/>
+            <entry key="157" type="xint" value="1"/>
+            <entry key="158" type="xint" value="0"/>
+            <entry key="159" type="xint" value="1"/>
+            <entry key="160" type="xint" value="0"/>
+            <entry key="161" type="xint" value="1"/>
+            <entry key="162" type="xint" value="0"/>
+            <entry key="163" type="xint" value="1"/>
+            <entry key="164" type="xint" value="0"/>
+            <entry key="165" type="xint" value="1"/>
+            <entry key="166" type="xint" value="0"/>
+            <entry key="167" type="xint" value="1"/>
+            <entry key="168" type="xint" value="0"/>
+            <entry key="169" type="xint" value="1"/>
+            <entry key="170" type="xint" value="0"/>
+            <entry key="171" type="xint" value="1"/>
+            <entry key="172" type="xint" value="0"/>
+            <entry key="173" type="xint" value="1"/>
+            <entry key="174" type="xint" value="0"/>
+            <entry key="175" type="xint" value="1"/>
+        </config>
+        <config key="values">
+            <entry key="array-size" type="xint" value="176"/>
+            <entry key="0" type="xstring" value="CUS12098 MINERA LOS PELAMBRES"/>
+            <entry key="1" type="xstring" value="MINING"/>
+            <entry key="2" type="xstring" value="900334071 ZONA FRANCA ESPECIAL CEMENTERA DEL MAGDALENA MEDIO S.A.S"/>
+            <entry key="3" type="xstring" value="CEMENT"/>
+            <entry key="4" type="xstring" value="902020100 CEMEX CARACOLITO S.A"/>
+            <entry key="5" type="xstring" value="CEMENT"/>
+            <entry key="6" type="xstring" value="8600137717 AJOVER DARNEL S.A.S"/>
+            <entry key="7" type="xstring" value="ENGINEERING - CONSTRUCTION - SERVICES"/>
+            <entry key="8" type="xstring" value="20100017572 SOCIEDAD MINERA EL BROCAL S.A.A"/>
+            <entry key="9" type="xstring" value="MINING"/>
+            <entry key="10" type="xstring" value="20100055237 ALICORP S.A.A."/>
+            <entry key="11" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="12" type="xstring" value="20132367800 MINERA AURIFERA RETAMAS S.A."/>
+            <entry key="13" type="xstring" value="MINING"/>
+            <entry key="14" type="xstring" value="20136150473 CONSORCIO MINERO HORIZONTE S.R.L"/>
+            <entry key="15" type="xstring" value="MINING"/>
+            <entry key="16" type="xstring" value="20140688640 COMPAÑIA MINERA COIMOLACHE S.A."/>
+            <entry key="17" type="xstring" value="MINING"/>
+            <entry key="18" type="xstring" value="20224748711 CORPORACION PESQUERA INCA S.A.C."/>
+            <entry key="19" type="xstring" value="PORTS - TRANSPORTATION - WAREHOUSING"/>
+            <entry key="20" type="xstring" value="20305909611 MEXICHEM PERU S.A."/>
+            <entry key="21" type="xstring" value="SUGAR MILLS - AGRICULTURE - FORESTRY - FISHING"/>
+            <entry key="22" type="xstring" value="20370146994 CORPORACION ACEROS AREQUIPA S.A."/>
+            <entry key="23" type="xstring" value="STEEL"/>
+            <entry key="24" type="xstring" value="20402885549 CORPORACION ACEROS AREQUIPA S.A. : EMPRESA SIDERURGICA DEL PERU S.A.A."/>
+            <entry key="25" type="xstring" value="STEEL"/>
+            <entry key="26" type="xstring" value="20419387658 CEMENTOS PACASMAYO S.A.A."/>
+            <entry key="27" type="xstring" value="CEMENT"/>
+            <entry key="28" type="xstring" value="20482548459 FUERZA CONSTRUCTORES S.A.C."/>
+            <entry key="29" type="xstring" value="ENGINEERING - CONSTRUCTION - SERVICES"/>
+            <entry key="30" type="xstring" value="20507828915 GOLD FIELDS LA CIMA S.A."/>
+            <entry key="31" type="xstring" value="MINING"/>
+            <entry key="32" type="xstring" value="20511165181 HUDBAY PERU S.A.C."/>
+            <entry key="33" type="xstring" value="MINING"/>
+            <entry key="34" type="xstring" value="20513462388 DP WORLD CALLAO S.R.L."/>
+            <entry key="35" type="xstring" value="PORTS - TRANSPORTATION - WAREHOUSING"/>
+            <entry key="36" type="xstring" value="20517932346 TUBERIAS Y GEOSISTEMAS DEL PERU SA - TUBERIAS Y GEOS S.A"/>
+            <entry key="37" type="xstring" value="ENGINEERING - CONSTRUCTION - SERVICES"/>
+            <entry key="38" type="xstring" value="20538529398 PROCESADORA INDUSTRIAL RIO SECO S.A.C."/>
+            <entry key="39" type="xstring" value="MINING"/>
+            <entry key="40" type="xstring" value="20538728757 FUNDICION CHILCA S.A."/>
+            <entry key="41" type="xstring" value="STEEL"/>
+            <entry key="42" type="xstring" value="20600373863 SOLETANCHE BACHY PERU S.A.C."/>
+            <entry key="43" type="xstring" value="ENGINEERING - CONSTRUCTION - SERVICES"/>
+            <entry key="44" type="xstring" value="20601605385 KALLPA GENERACION S.A. : ORAZUL ENERGY PERU S.A."/>
+            <entry key="45" type="xstring" value="ENERGY - UTILITIES"/>
+            <entry key="46" type="xstring" value="20606988363-0 IDICO PERU SOCIEDAD ANONIMA CERRADA"/>
+            <entry key="47" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="48" type="xstring" value="20607063029 SAAM TOWAGE PERU S.A.C."/>
+            <entry key="49" type="xstring" value="PORTS - TRANSPORTATION - WAREHOUSING"/>
+            <entry key="50" type="xstring" value="20607820857 ENGINEERING TOTAL PERU SAC"/>
+            <entry key="51" type="xstring" value="ENGINEERING - CONSTRUCTION - SERVICES"/>
+            <entry key="52" type="xstring" value="20610699155 NEW STEEL PERU"/>
+            <entry key="53" type="xstring" value="STEEL"/>
+            <entry key="54" type="xstring" value="CUS16904 CONSORCIO INDUSTRIAL DE ALIMENTOS S.A. (CIAL)"/>
+            <entry key="55" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="56" type="xstring" value="CUS16905 CIA. PESQUERA CAMANCHACA"/>
+            <entry key="57" type="xstring" value="SUGAR MILLS - AGRICULTURE - FORESTRY - FISHING"/>
+            <entry key="58" type="xstring" value="CUS16913 G&amp;G PERFORACIONES"/>
+            <entry key="59" type="xstring" value="OIL&amp;GAS"/>
+            <entry key="60" type="xstring" value="CUS16914 PILOTES TERRATEST"/>
+            <entry key="61" type="xstring" value="OIL&amp;GAS"/>
+            <entry key="62" type="xstring" value="CUS16932 PLASTIFAR CENTROAMERICA S.A"/>
+            <entry key="63" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="64" type="xstring" value="CUS16933 COPEX INC"/>
+            <entry key="65" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="66" type="xstring" value="CUS16934 ACERO ESTRELLA"/>
+            <entry key="67" type="xstring" value="STEEL"/>
+            <entry key="68" type="xstring" value="CUS16936 COMERCIALIZADORA INTERNACIONAL DE AZÚCARES Y MIELES S.A"/>
+            <entry key="69" type="xstring" value="SUGAR MILLS - AGRICULTURE - FORESTRY - FISHING"/>
+            <entry key="70" type="xstring" value="CUS16937 INDUTRIAL PROCESS CONTROLS"/>
+            <entry key="71" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="72" type="xstring" value="CUS16944 PETROMOVIL, S.A"/>
+            <entry key="73" type="xstring" value="OIL&amp;GAS"/>
+            <entry key="74" type="xstring" value="CUS16945 NOATUM LOGISTICS"/>
+            <entry key="75" type="xstring" value="PORTS - TRANSPORTATION - WAREHOUSING"/>
+            <entry key="76" type="xstring" value="CUS16968 ENFRAGEN CENTRAL AMERICA : ISTMUS HYDRO POWER S.R.L."/>
+            <entry key="77" type="xstring" value="ENERGY - UTILITIES"/>
+            <entry key="78" type="xstring" value="CUS16969 CRANE WORLDWIDE LOGISTICS LLC"/>
+            <entry key="79" type="xstring" value="PORTS - TRANSPORTATION - WAREHOUSING"/>
+            <entry key="80" type="xstring" value="CUS16970 DP WORLD CALLAO S.R.L. : DP WORLD LOGISTICS SRL"/>
+            <entry key="81" type="xstring" value="PORTS - TRANSPORTATION - WAREHOUSING"/>
+            <entry key="82" type="xstring" value="CUS16972 MAXIMUM LIFT PARTS OF PR. INC."/>
+            <entry key="83" type="xstring" value="PORTS - TRANSPORTATION - WAREHOUSING"/>
+            <entry key="84" type="xstring" value="CUS16977 FABOCE"/>
+            <entry key="85" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="86" type="xstring" value="CUS16979 CONSORCIO MINERO HORIZONTE S.R.L : 20406339361 CORI PUNO S.L.R"/>
+            <entry key="87" type="xstring" value="MINING"/>
+            <entry key="88" type="xstring" value="CUS16990 ENFRAGEN CENTRAL AMERICA : DIVISA SOLAR S.A"/>
+            <entry key="89" type="xstring" value="ENERGY - UTILITIES"/>
+            <entry key="90" type="xstring" value="CUS16991 SOFTYS PERU S.A.C. : SOFTYS GACHANCIPÁ S.A."/>
+            <entry key="91" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="92" type="xstring" value="CUS16996 ENFRAGEN CENTRAL AMERICA : BONTEX S.A"/>
+            <entry key="93" type="xstring" value="ENERGY - UTILITIES"/>
+            <entry key="94" type="xstring" value="CUS17008 ADECOAGRO URUGUAY S.A."/>
+            <entry key="95" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="96" type="xstring" value="CUS17014 SOFTYS GACHANCIPA S.A."/>
+            <entry key="97" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="98" type="xstring" value="CUS17051 PRODUCTOS INDUSTRIALES JBRAVO"/>
+            <entry key="99" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="100" type="xstring" value="CUS17067 INDELCA"/>
+            <entry key="101" type="xstring" value="ENGINEERING - CONSTRUCTION - SERVICES"/>
+            <entry key="102" type="xstring" value="CUS17073 AES DOMINICANA : I. E. DR PROJECTS I, S.R.L."/>
+            <entry key="103" type="xstring" value="ENERGY - UTILITIES"/>
+            <entry key="104" type="xstring" value="CUS17104 INDUSTRIAL DISTRIBUTORS INTERNATIONAL CO"/>
+            <entry key="105" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="106" type="xstring" value="CUS17151 PILAGA S.A"/>
+            <entry key="107" type="xstring" value="SUGAR MILLS - AGRICULTURE - FORESTRY - FISHING"/>
+            <entry key="108" type="xstring" value="CUS17163 ESMICAL ESPECIALISTA EN MINERALES"/>
+            <entry key="109" type="xstring" value="MINING"/>
+            <entry key="110" type="xstring" value="CUS17093 KOMAK"/>
+            <entry key="111" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="112" type="xstring" value="CUS17132 TC - TRADE CAVACO SERVICOS DE COMERCIO EXTERIOR LTDA"/>
+            <entry key="113" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="114" type="xstring" value="CUS17136 GRUPO GLORIA FOODS ECUADOR"/>
+            <entry key="115" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="116" type="xstring" value="CUS17153 MCT-ENTERPRISES MEDCOR &amp; MCTOOLS"/>
+            <entry key="117" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="118" type="xstring" value="CUS17221 BORDER STATES"/>
+            <entry key="119" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="120" type="xstring" value="76541630-2 SOCIEDAD PUNTA DE LOBOS S.A"/>
+            <entry key="121" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="122" type="xstring" value="77.777.134-5 SAAM TOWAGE CHILE SPA"/>
+            <entry key="123" type="xstring" value="PORTS - TRANSPORTATION - WAREHOUSING"/>
+            <entry key="124" type="xstring" value="80186300-0 CONSORCIO INDUSTRIAL DE ALIMENTOS S.A."/>
+            <entry key="125" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="126" type="xstring" value="92387000-8 SOCIEDAD PESQUERA LANDES S.A."/>
+            <entry key="127" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="128" type="xstring" value="96853940-K PROMET SERVICIOS SA"/>
+            <entry key="129" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="130" type="xstring" value="890106527-5 PROCAPS S.A."/>
+            <entry key="131" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="132" type="xstring" value="20102427891 20102427891 TURISMO CIVA SAC"/>
+            <entry key="133" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="134" type="xstring" value="20170072465 SOCIEDAD MINERA CERRO VERDE S.A.A."/>
+            <entry key="135" type="xstring" value="MINING"/>
+            <entry key="136" type="xstring" value="20502432657 EMPRESA DE GENERACIÓN HUANZA"/>
+            <entry key="137" type="xstring" value="PORTS - TRANSPORTATION - WAREHOUSING"/>
+            <entry key="138" type="xstring" value="20507975977 COMPAÑIA DE MINAS BUENAVENTURA S.A.A. : MINERA LA ZANJA S.R.L."/>
+            <entry key="139" type="xstring" value="MINING"/>
+            <entry key="140" type="xstring" value="20512218424 GLOBAL MEGA S.A.C."/>
+            <entry key="141" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="142" type="xstring" value="20543011976 TREN URBANO DE LIMA S.A."/>
+            <entry key="143" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="144" type="xstring" value="20551198058 TDM GEOSINTETICOS S.A."/>
+            <entry key="145" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="146" type="xstring" value="20557410008 METRO DE LIMA LINEA 2 SA"/>
+            <entry key="147" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="148" type="xstring" value="CUS17015 20102427891 TURISMO CIVA SAC"/>
+            <entry key="149" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="150" type="xstring" value="CUS17048 GRUPO BOCEL"/>
+            <entry key="151" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="152" type="xstring" value="CUS17052 BALTIMORE DOMINICANA S.A."/>
+            <entry key="153" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="154" type="xstring" value="CUS17061 ATRIUM GLOBAL PARTS"/>
+            <entry key="155" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="156" type="xstring" value="CUS17064 HUEBNER PERU SOCIEDAD ANONIMA CERRADA"/>
+            <entry key="157" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="158" type="xstring" value="CUS17066 GREEN EARTH INVESTMENTS"/>
+            <entry key="159" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="160" type="xstring" value="CUS17150 SYMRISE"/>
+            <entry key="161" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="162" type="xstring" value="CUS17224 TRINIDAD TISSUES LIMITED"/>
+            <entry key="163" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="164" type="xstring" value="CUS17225 GRUPO FAMILIA REPUBLICA DOMINICANA"/>
+            <entry key="165" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="166" type="xstring" value="CUS17226 SYNTHEC SOLUTIONS SAC"/>
+            <entry key="167" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="168" type="xstring" value="901238503 HOSTDIME GLOBAL DATA SAS"/>
+            <entry key="169" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="170" type="xstring" value="204092050581 INCA BIOTEC SAC"/>
+            <entry key="171" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="172" type="xstring" value="CUS16465 EXPERTSUPPLY CIA. LTDA."/>
+            <entry key="173" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+            <entry key="174" type="xstring" value="CUS17145 SOLUCIONES INGENIERÍA Y SERVICIOS SA"/>
+            <entry key="175" type="xstring" value="GENERAL MANUFACTURING - WHOLESALE TRADE"/>
+        </config>
+        <entry key="rowIdPrefix" type="xstring" value="Row"/>
+        <entry key="rowIdSuffix" type="xstring" value=""/>
+        <entry key="rowIdStartValue" type="xint" value="0"/>
+        <entry key="highlightOutputTable" type="xboolean" value="false"/>
+        <config key="columnProperties">
+            <config key="0">
+                <entry key="UserSetValues" type="xboolean" value="true"/>
+                <entry key="MissValuePattern" type="xstring" value=""/>
+                <entry key="FormatParameter" type="xstring" isnull="true" value=""/>
+                <entry key="ReadPossValsFromFile" type="xboolean" value="false"/>
+                <entry key="SkipThisColumn" type="xboolean" value="false"/>
+                <entry key="ColumnName" type="xstring" value="Customer"/>
+                <config key="ColumnClass">
+                    <entry key="cell_class" type="xstring" value="org.knime.core.data.def.StringCell"/>
+                    <entry key="is_null" type="xboolean" value="false"/>
+                </config>
+            </config>
+            <config key="1">
+                <entry key="UserSetValues" type="xboolean" value="true"/>
+                <entry key="MissValuePattern" type="xstring" value=""/>
+                <entry key="FormatParameter" type="xstring" isnull="true" value=""/>
+                <entry key="ReadPossValsFromFile" type="xboolean" value="false"/>
+                <entry key="SkipThisColumn" type="xboolean" value="false"/>
+                <entry key="ColumnName" type="xstring" value="Customer Type"/>
+                <config key="ColumnClass">
+                    <entry key="cell_class" type="xstring" value="org.knime.core.data.def.StringCell"/>
+                    <entry key="is_null" type="xboolean" value="false"/>
+                </config>
+            </config>
+        </config>
+    </config>
+    <config key="nodeAnnotation">
+        <entry key="text" type="xstring" value="Ajsutes de %%00010Customer Type"/>
+        <entry key="contentType" type="xstring" value="text/plain"/>
+        <entry key="bgcolor" type="xint" value="16777215"/>
+        <entry key="x-coordinate" type="xint" value="0"/>
+        <entry key="y-coordinate" type="xint" value="0"/>
+        <entry key="width" type="xint" value="0"/>
+        <entry key="height" type="xint" value="0"/>
+        <entry key="alignment" type="xstring" value="CENTER"/>
+        <entry key="borderSize" type="xint" value="0"/>
+        <entry key="borderColor" type="xint" value="0"/>
+        <entry key="defFontSize" type="xint" value="-1"/>
+        <entry key="annotation-version" type="xint" value="20230412"/>
+        <config key="styles"/>
+    </config>
+    <entry key="customDescription" type="xstring" isnull="true" value=""/>
+    <entry key="state" type="xstring" value="EXECUTED"/>
+    <entry key="factory" type="xstring" value="org.knime.base.node.io.tablecreator.TableCreator2NodeFactory"/>
+    <entry key="node-name" type="xstring" value="Table Creator"/>
+    <entry key="node-bundle-name" type="xstring" value="KNIME Base Nodes"/>
+    <entry key="node-bundle-symbolic-name" type="xstring" value="org.knime.base"/>
+    <entry key="node-bundle-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
+    <entry key="node-bundle-version" type="xstring" value="5.4.4.v202504301443"/>
+    <entry key="node-feature-name" type="xstring" value="KNIME Base nodes"/>
+    <entry key="node-feature-symbolic-name" type="xstring" value="org.knime.features.base.feature.group"/>
+    <entry key="node-feature-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
+    <entry key="node-feature-version" type="xstring" value="5.4.4.v202504301443"/>
+    <config key="factory_settings"/>
+    <entry key="name" type="xstring" value="Table Creator"/>
+    <entry key="hasContent" type="xboolean" value="true"/>
+    <entry key="isInactive" type="xboolean" value="false"/>
+    <config key="ports">
+        <config key="port_1">
+            <entry key="index" type="xint" value="1"/>
+            <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
+            <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
+            <entry key="port_object_summary" type="xstring" value="Rows: 88, Cols: 2"/>
+            <entry key="port_dir_location" type="xstring" value="port_1"/>
+        </config>
+    </config>
+    <config key="filestores">
+        <entry key="file_store_location" type="xstring" isnull="true" value=""/>
+        <entry key="file_store_id" type="xstring" value="abc4b6ce-713b-4243-9a9e-7f53f934228f"/>
+    </config>
+</config>

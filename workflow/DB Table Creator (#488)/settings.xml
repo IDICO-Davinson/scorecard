@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns="http://www.knime.org/2008/09/XMLConfig" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.knime.org/2008/09/XMLConfig http://www.knime.org/XMLConfig_2008_09.xsd" key="settings.xml">
+    <entry key="node_file" type="xstring" value="settings.xml"/>
+    <config key="flow_stack"/>
+    <config key="internal_node_subsettings">
+        <entry key="memory_policy" type="xstring" value="CacheSmallInMemory"/>
+    </config>
+    <config key="model">
+        <config key="dbTable_Internals">
+            <entry key="SettingsModelID" type="xstring" value="SMID_dbmetadata"/>
+            <entry key="EnabledStatus" type="xboolean" value="true"/>
+        </config>
+        <config key="dbTable">
+            <entry key="database" type="xstring" value=""/>
+            <entry key="schema" type="xstring" value="analytics"/>
+            <entry key="table" type="xstring" value="test_knime"/>
+        </config>
+        <config key="TempTable_Internals">
+            <entry key="SettingsModelID" type="xstring" value="SMID_boolean"/>
+            <entry key="EnabledStatus" type="xboolean" value="true"/>
+        </config>
+        <entry key="TempTable" type="xboolean" value="false"/>
+        <config key="IfTableExists_Internals">
+            <entry key="SettingsModelID" type="xstring" value="SMID_string"/>
+            <entry key="EnabledStatus" type="xboolean" value="true"/>
+        </config>
+        <entry key="IfTableExists" type="xstring" value="IGNORE"/>
+        <config key="UseDynamicSettings_Internals">
+            <entry key="SettingsModelID" type="xstring" value="SMID_boolean"/>
+            <entry key="EnabledStatus" type="xboolean" value="false"/>
+        </config>
+        <entry key="UseDynamicSettings" type="xboolean" value="false"/>
+        <config key="AdditionalOptions_Internals">
+            <entry key="SettingsModelID" type="xstring" value="SMID_string"/>
+            <entry key="EnabledStatus" type="xboolean" value="true"/>
+        </config>
+        <entry key="AdditionalOptions" type="xstring" value=""/>
+        <config key="Keys"/>
+        <config key="Columns">
+            <config key="Column0">
+                <entry key="columnName" type="xstring" value="sales_rep"/>
+                <entry key="sqlTypeString" type="xstring" value="varchar"/>
+                <entry key="notNull" type="xboolean" value="false"/>
+            </config>
+            <config key="Column1">
+                <entry key="columnName" type="xstring" value="cantidad_oportunidades"/>
+                <entry key="sqlTypeString" type="xstring" value="float"/>
+                <entry key="notNull" type="xboolean" value="false"/>
+            </config>
+            <config key="Column2">
+                <entry key="columnName" type="xstring" value="cumplimiento_oportunidades"/>
+                <entry key="sqlType" type="xstring" value="FLOAT"/>
+                <entry key="sqlTypeString" type="xstring" value="float"/>
+                <entry key="notNull" type="xboolean" value="false"/>
+            </config>
+            <config key="Column3">
+                <entry key="columnName" type="xstring" value="nivel_cumplimiento_oportunidades"/>
+                <entry key="sqlTypeString" type="xstring" value="varchar"/>
+                <entry key="notNull" type="xboolean" value="false"/>
+            </config>
+            <config key="Column4">
+                <entry key="columnName" type="xstring" value="cuota_acumulada_año_oportunidades"/>
+                <entry key="sqlTypeString" type="xstring" value="float"/>
+                <entry key="notNull" type="xboolean" value="false"/>
+            </config>
+            <config key="Column5">
+                <entry key="columnName" type="xstring" value="cuota_anual_cantidad_oportunidades"/>
+                <entry key="sqlTypeString" type="xstring" value="float"/>
+                <entry key="notNull" type="xboolean" value="false"/>
+            </config>
+            <config key="Column6">
+                <entry key="columnName" type="xstring" value="monto_cotizaciones"/>
+                <entry key="sqlTypeString" type="xstring" value="float"/>
+                <entry key="notNull" type="xboolean" value="false"/>
+            </config>
+            <config key="Column7">
+                <entry key="columnName" type="xstring" value="cuota_monto_cotizaciones"/>
+                <entry key="sqlTypeString" type="xstring" value="float"/>
+                <entry key="notNull" type="xboolean" value="false"/>
+            </config>
+            <config key="Column8">
+                <entry key="columnName" type="xstring" value="cumplimiento_cotizaciones"/>
+                <entry key="sqlTypeString" type="xstring" value="float"/>
+                <entry key="notNull" type="xboolean" value="false"/>
+            </config>
+            <config key="Column9">
+                <entry key="columnName" type="xstring" value="nivel_cumplimiento_cotizaciones"/>
+                <entry key="sqlTypeString" type="xstring" value="varchar"/>
+                <entry key="notNull" type="xboolean" value="false"/>
+            </config>
+            <config key="Column10">
+                <entry key="columnName" type="xstring" value="monto_ordenes_ventas"/>
+                <entry key="sqlTypeString" type="xstring" value="float"/>
+                <entry key="notNull" type="xboolean" value="false"/>
+            </config>
+            <config key="Column11">
+                <entry key="columnName" type="xstring" value="cuota_monto_ordenes_ventas"/>
+                <entry key="sqlTypeString" type="xstring" value="float"/>
+                <entry key="notNull" type="xboolean" value="false"/>
+            </config>
+            <config key="Column12">
+                <entry key="columnName" type="xstring" value="cumplimiento_ordenes_ventas"/>
+                <entry key="sqlTypeString" type="xstring" value="float"/>
+                <entry key="notNull" type="xboolean" value="false"/>
+            </config>
+            <config key="Column13">
+                <entry key="columnName" type="xstring" value="nivel_cumplimiento_ordenes_ventas"/>
+                <entry key="sqlTypeString" type="xstring" value="varchar"/>
+                <entry key="notNull" type="xboolean" value="false"/>
+            </config>
+            <config key="Column14">
+                <entry key="columnName" type="xstring" value="hit_rate"/>
+                <entry key="sqlTypeString" type="xstring" value="float"/>
+                <entry key="notNull" type="xboolean" value="false"/>
+            </config>
+            <config key="Column15">
+                <entry key="columnName" type="xstring" value="cuota_hit_rate"/>
+                <entry key="sqlTypeString" type="xstring" value="float"/>
+                <entry key="notNull" type="xboolean" value="false"/>
+            </config>
+            <config key="Column16">
+                <entry key="columnName" type="xstring" value="cumplimiento_hit_rate"/>
+                <entry key="sqlTypeString" type="xstring" value="float"/>
+                <entry key="notNull" type="xboolean" value="false"/>
+            </config>
+            <config key="Column17">
+                <entry key="columnName" type="xstring" value="nivel_cumplimiento_hit_rate"/>
+                <entry key="sqlTypeString" type="xstring" value="varchar"/>
+                <entry key="notNull" type="xboolean" value="false"/>
+            </config>
+            <config key="Column18">
+                <entry key="columnName" type="xstring" value="margen_bruto"/>
+                <entry key="sqlTypeString" type="xstring" value="float"/>
+                <entry key="notNull" type="xboolean" value="false"/>
+            </config>
+            <config key="Column19">
+                <entry key="columnName" type="xstring" value="cuota_margen_bruto"/>
+                <entry key="sqlTypeString" type="xstring" value="float"/>
+                <entry key="notNull" type="xboolean" value="false"/>
+            </config>
+            <config key="Column20">
+                <entry key="columnName" type="xstring" value="cumplimiento_margen_bruto"/>
+                <entry key="sqlTypeString" type="xstring" value="float"/>
+                <entry key="notNull" type="xboolean" value="false"/>
+            </config>
+            <config key="Column21">
+                <entry key="columnName" type="xstring" value="nivel_cumplimiento_margen_bruto"/>
+                <entry key="sqlType" type="xstring" value="VARCHAR"/>
+                <entry key="sqlTypeString" type="xstring" value="varchar"/>
+                <entry key="notNull" type="xboolean" value="false"/>
+            </config>
+            <config key="Column22">
+                <entry key="columnName" type="xstring" value="año_analisis"/>
+                <entry key="sqlType" type="xstring" value="VARCHAR"/>
+                <entry key="sqlTypeString" type="xstring" value="varchar"/>
+                <entry key="notNull" type="xboolean" value="false"/>
+            </config>
+        </config>
+        <config key="NameBasedKeys"/>
+        <config key="KnimeBasedTypeMapping"/>
+        <config key="NameBasedTypeMapping"/>
+    </config>
+    <entry key="customDescription" type="xstring" isnull="true" value=""/>
+    <entry key="state" type="xstring" value="EXECUTED"/>
+    <entry key="factory" type="xstring" value="org.knime.database.node.utility.tablecreator.DBTableCreateNodeFactory2"/>
+    <entry key="node-name" type="xstring" value="DB Table Creator"/>
+    <entry key="node-bundle-name" type="xstring" value="KNIME database nodes"/>
+    <entry key="node-bundle-symbolic-name" type="xstring" value="org.knime.database.nodes"/>
+    <entry key="node-bundle-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
+    <entry key="node-bundle-version" type="xstring" value="5.4.1.v202501291459"/>
+    <entry key="node-feature-name" type="xstring" value="KNIME Database"/>
+    <entry key="node-feature-symbolic-name" type="xstring" value="org.knime.features.database.feature.group"/>
+    <entry key="node-feature-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
+    <entry key="node-feature-version" type="xstring" value="5.4.4.v202504301444"/>
+    <config key="factory_settings"/>
+    <config key="node_creation_config">
+        <config key="KNIME Data Table"/>
+        <config key="DB Input">
+            <entry key="object_class" type="xstring" value="org.knime.database.port.DBSessionPortObject"/>
+        </config>
+        <config key="DB Output">
+            <entry key="object_class" type="xstring" value="org.knime.database.port.DBSessionPortObject"/>
+        </config>
+    </config>
+    <entry key="name" type="xstring" value="DB Table Creator"/>
+    <entry key="hasContent" type="xboolean" value="true"/>
+    <entry key="isInactive" type="xboolean" value="false"/>
+    <config key="ports">
+        <config key="port_1">
+            <entry key="index" type="xint" value="1"/>
+            <entry key="port_spec_class" type="xstring" value="org.knime.database.port.DBSessionPortObjectSpec"/>
+            <entry key="port_object_class" type="xstring" value="org.knime.database.port.DBSessionPortObject"/>
+            <entry key="port_object_summary" type="xstring" value="PostgreSQL 470ac34d-2872-4eeb-939a-50d2b5b4f1a1"/>
+            <entry key="port_spec_location" type="xstring" value="spec/spec.zip"/>
+            <entry key="port_object_location" type="xstring" value="object/portobject.zip"/>
+            <entry key="port_dir_location" type="xstring" value="port_1"/>
+        </config>
+    </config>
+    <config key="filestores">
+        <entry key="file_store_location" type="xstring" isnull="true" value=""/>
+        <entry key="file_store_id" type="xstring" value="2d9f1c08-40ec-4b95-aeaa-71db2c268880"/>
+    </config>
+</config>

@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns="http://www.knime.org/2008/09/XMLConfig" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.knime.org/2008/09/XMLConfig http://www.knime.org/XMLConfig_2008_09.xsd" key="settings.xml">
+    <entry key="node_file" type="xstring" value="settings.xml"/>
+    <config key="flow_stack"/>
+    <config key="internal_node_subsettings">
+        <entry key="memory_policy" type="xstring" value="CacheSmallInMemory"/>
+    </config>
+    <config key="model">
+        <config key="column-filter">
+            <entry key="filter-type" type="xstring" value="STANDARD"/>
+            <config key="included_names">
+                <entry key="array-size" type="xint" value="2"/>
+                <entry key="0" type="xstring" value="Id"/>
+                <entry key="1" type="xstring" value="Name"/>
+            </config>
+            <config key="excluded_names">
+                <entry key="array-size" type="xint" value="64"/>
+                <entry key="0" type="xstring" value="ABX__c"/>
+                <entry key="1" type="xstring" value="Phone"/>
+                <entry key="2" type="xstring" value="AccountSource"/>
+                <entry key="3" type="xstring" value="Type"/>
+                <entry key="4" type="xstring" value="ActivityMetricId"/>
+                <entry key="5" type="xstring" value="BillingAddress"/>
+                <entry key="6" type="xstring" value="BillingGeocodeAccuracy"/>
+                <entry key="7" type="xstring" value="Brand__c"/>
+                <entry key="8" type="xstring" value="Category__c"/>
+                <entry key="9" type="xstring" value="BillingCity"/>
+                <entry key="10" type="xstring" value="Description"/>
+                <entry key="11" type="xstring" value="BillingCountry"/>
+                <entry key="12" type="xstring" value="CreatedById"/>
+                <entry key="13" type="xstring" value="CreatedDate"/>
+                <entry key="14" type="xstring" value="whatslly__Created_by_Whatslly__c"/>
+                <entry key="15" type="xstring" value="Currency__c"/>
+                <entry key="16" type="xstring" value="Custom_Form__c"/>
+                <entry key="17" type="xstring" value="Jigsaw"/>
+                <entry key="18" type="xstring" value="IsDeleted"/>
+                <entry key="19" type="xstring" value="Email__c"/>
+                <entry key="20" type="xstring" value="NumberOfEmployees"/>
+                <entry key="21" type="xstring" value="IDICO_Services__c"/>
+                <entry key="22" type="xstring" value="IDICO_Sievo_Stage__c"/>
+                <entry key="23" type="xstring" value="Industry"/>
+                <entry key="24" type="xstring" value="JigsawCompanyId"/>
+                <entry key="25" type="xstring" value="LastActivityDate"/>
+                <entry key="26" type="xstring" value="LastModifiedById"/>
+                <entry key="27" type="xstring" value="LastModifiedDate"/>
+                <entry key="28" type="xstring" value="LastReferencedDate"/>
+                <entry key="29" type="xstring" value="LastViewedDate"/>
+                <entry key="30" type="xstring" value="whatslly__Last_WhatsApp_Message_Time__c"/>
+                <entry key="31" type="xstring" value="BillingLatitude"/>
+                <entry key="32" type="xstring" value="BillingLongitude"/>
+                <entry key="33" type="xstring" value="MasterRecordId"/>
+                <entry key="34" type="xstring" value="NIT__c"/>
+                <entry key="35" type="xstring" value="Netsuite_ID__c"/>
+                <entry key="36" type="xstring" value="Netsuite_Name__c"/>
+                <entry key="37" type="xstring" value="OwnerId"/>
+                <entry key="38" type="xstring" value="ParentId"/>
+                <entry key="39" type="xstring" value="PhotoUrl"/>
+                <entry key="40" type="xstring" value="Primary_Currency__c"/>
+                <entry key="41" type="xstring" value="RecordTypeId"/>
+                <entry key="42" type="xstring" value="SicDesc"/>
+                <entry key="43" type="xstring" value="SIEVO_Status__c"/>
+                <entry key="44" type="xstring" value="ShippingAddress"/>
+                <entry key="45" type="xstring" value="ShippingCity"/>
+                <entry key="46" type="xstring" value="ShippingCountry"/>
+                <entry key="47" type="xstring" value="ShippingGeocodeAccuracy"/>
+                <entry key="48" type="xstring" value="ShippingLatitude"/>
+                <entry key="49" type="xstring" value="ShippingLongitude"/>
+                <entry key="50" type="xstring" value="ShippingState"/>
+                <entry key="51" type="xstring" value="ShippingStreet"/>
+                <entry key="52" type="xstring" value="ShippingPostalCode"/>
+                <entry key="53" type="xstring" value="BillingState"/>
+                <entry key="54" type="xstring" value="BillingStreet"/>
+                <entry key="55" type="xstring" value="Subsidiary__c"/>
+                <entry key="56" type="xstring" value="SystemModstamp"/>
+                <entry key="57" type="xstring" value="Target_Company_SIEVO__c"/>
+                <entry key="58" type="xstring" value="whatslly__Tuvis_Chat_Id__c"/>
+                <entry key="59" type="xstring" value="whatslly__Whatslly_Person_Id__c"/>
+                <entry key="60" type="xstring" value="Vendor_Approved__c"/>
+                <entry key="61" type="xstring" value="VendorID__c"/>
+                <entry key="62" type="xstring" value="Website"/>
+                <entry key="63" type="xstring" value="BillingPostalCode"/>
+            </config>
+            <entry key="enforce_option" type="xstring" value="EnforceInclusion"/>
+            <config key="name_pattern">
+                <entry key="pattern" type="xstring" value=""/>
+                <entry key="type" type="xstring" value="Wildcard"/>
+                <entry key="caseSensitive" type="xboolean" value="true"/>
+                <entry key="excludeMatching" type="xboolean" value="false"/>
+            </config>
+            <config key="datatype">
+                <config key="typelist"/>
+            </config>
+        </config>
+    </config>
+    <config key="variables"/>
+    <entry key="customDescription" type="xstring" isnull="true" value=""/>
+    <entry key="state" type="xstring" value="EXECUTED"/>
+    <entry key="factory" type="xstring" value="org.knime.base.node.preproc.filter.column.DataColumnSpecFilterNodeFactory"/>
+    <entry key="node-name" type="xstring" value="Column Filter"/>
+    <entry key="node-bundle-name" type="xstring" value="KNIME Base Nodes"/>
+    <entry key="node-bundle-symbolic-name" type="xstring" value="org.knime.base"/>
+    <entry key="node-bundle-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
+    <entry key="node-bundle-version" type="xstring" value="5.4.4.v202504301443"/>
+    <entry key="node-feature-name" type="xstring" value="KNIME Base nodes"/>
+    <entry key="node-feature-symbolic-name" type="xstring" value="org.knime.features.base.feature.group"/>
+    <entry key="node-feature-vendor" type="xstring" value="KNIME AG, Zurich, Switzerland"/>
+    <entry key="node-feature-version" type="xstring" value="5.4.4.v202504301443"/>
+    <config key="factory_settings"/>
+    <entry key="name" type="xstring" value="Column Filter"/>
+    <entry key="hasContent" type="xboolean" value="true"/>
+    <entry key="isInactive" type="xboolean" value="false"/>
+    <config key="ports">
+        <config key="port_1">
+            <entry key="index" type="xint" value="1"/>
+            <entry key="port_spec_class" type="xstring" value="org.knime.core.data.DataTableSpec"/>
+            <entry key="port_object_class" type="xstring" value="org.knime.core.node.BufferedDataTable"/>
+            <entry key="port_object_summary" type="xstring" value="Rows: 9783, Cols: 2"/>
+            <entry key="port_dir_location" type="xstring" value="port_1"/>
+        </config>
+    </config>
+    <config key="filestores">
+        <entry key="file_store_location" type="xstring" isnull="true" value=""/>
+        <entry key="file_store_id" type="xstring" value="693c6cbf-68c9-41f2-abaa-a276d178be33"/>
+    </config>
+</config>
